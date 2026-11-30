@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 695 | C++ | MIT | 2026-11-21 | False | active-research | high |
+| 700 | C++ | MIT | 2026-11-21 | False | active-research | high |
 
 LiDAR-inertial odometry aiming to work without sensor-specific modelling or heavy tuning.
 
@@ -34,4 +34,4 @@ LiDAR-inertial odometry aiming to work without sensor-specific modelling or heav
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

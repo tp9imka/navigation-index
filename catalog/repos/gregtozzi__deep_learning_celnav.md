@@ -24,4 +24,4 @@ Exploratory project on automating celestial navigation with deep learning and ed
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

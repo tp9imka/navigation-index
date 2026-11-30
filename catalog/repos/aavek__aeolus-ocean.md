@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 67 |  | BSD-3-Clause | 2023-07-14 | False | research-prototype | low |
+| 69 |  | BSD-3-Clause | 2023-07-14 | False | research-prototype | low |
 
 Collision avoidance simulator for COLREG-compliant autonomous ship navigation intended for use as a digital twin under varied weather and day/night conditions. Distributed only as a Windows binary release (v1.11); the repo holds no source code.
 
@@ -29,4 +29,4 @@ Collision avoidance simulator for COLREG-compliant autonomous ship navigation in
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

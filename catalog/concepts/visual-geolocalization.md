@@ -73,18 +73,18 @@ Matching UAV/ground imagery to satellite orthophotos or maps for absolute positi
 - [VPAIR](../../catalog/repos/aervisloc__vpair.md) - fit: medium - Repo for VPAIR, an aerial visual place recognition dataset matching low-altitude flight imagery to reference orthophotos.
 - [PairUAV](../../catalog/repos/yaxuanli-cn__pairuav.md) - fit: medium - Baseline for last-meter UAV navigation using diffusion-refined aerial visual servoing; serves as the baseline for the ACM MM 2026 UAV workshop challenge.
 - [MuseNet](../../catalog/repos/wtyhub__musenet.md) - fit: medium - Multiple-environment self-adaptive network for aerial-view geo-localization under varied weather (Pattern Recognition 2024).
-- [UASTHN](../../catalog/repos/arplaboratory__uasthn.md) - fit: medium - ICRA 2025 extension of STHN that adds uncertainty estimation to satellite-thermal homography, so the system can say when a fix is unreliable.
 - [SCC-Loc](../../catalog/repos/floralhercules__scc-loc.md) - fit: medium - Zero-shot UAV thermal geo-localization against satellite imagery without thermal-specific training.
+- [UASTHN](../../catalog/repos/arplaboratory__uasthn.md) - fit: medium - ICRA 2025 extension of STHN that adds uncertainty estimation to satellite-thermal homography, so the system can say when a fix is unreliable.
 - [UVDAR](../../catalog/repos/ctu-mrs__uvdar_core.md) - fit: medium - Mutual relative localization for UAV swarms using blinking ultraviolet LEDs and UV-sensitive cameras, from CTU MRS.
-- [U2S-CVGL (scale-aware UAV-to-satellite)](../../catalog/repos/uav-avl__u2s-cvgl.md) - fit: medium - Scale-aware cross-view geo-localization method for matching UAV views to satellite imagery when the altitude-driven scale difference is unknown.
 - [SatNav](../../catalog/repos/eku127__satnav.md) - fit: medium - Scalable benchmark and platform for long-horizon UAV vision-language navigation built from satellite imagery (NeurIPS 2026 Datasets track).
+- [U2S-CVGL (scale-aware UAV-to-satellite)](../../catalog/repos/uav-avl__u2s-cvgl.md) - fit: medium - Scale-aware cross-view geo-localization method for matching UAV views to satellite imagery when the altitude-driven scale difference is unknown.
 - [UAVM 2023 challenge](../../catalog/repos/layumi__uavm2023.md) - fit: medium - Page for the ACM MM 2023 drone-satellite matching challenge on University-160k, listing team code repos and the leaderboard.
 - [MBEG](../../catalog/repos/reza-zhu__acmmm23-solution-mbeg.md) - fit: medium - Modern-backbone efficient geo-localization solution for UAVM 2023 including distillation training.
+- [ScalLoc](../../catalog/repos/floralhercules__scalloc.md) - fit: medium - Continuous geo-localization of oblique thermal UAV sequences against a 2D satellite map (VGGT reconstruction + MINIMA-RoMa matching), with the Thermal-Oblique dataset: 216 trajectories, 28,112 frames.
 - [UAVision](../../catalog/repos/arborisers__uavision.md) - fit: medium - Map-matching-based visual localization software for UAVs in GNSS-denied settings, shipped with a GUI front end and demo.
 - [TERCOM-python (DSMAC-style scene matching)](../../catalog/repos/ayushmankumar7__tercom-python.md) - fit: medium - A single short OpenCV script that locates a Google Maps crop inside a larger map image with SIFT matching and a RANSAC homography, framed as DSMAC-style scene matching.
 - [Visual Locator](../../catalog/repos/rtwotwo__visual-locator.md) - fit: medium - Absolute drone positioning by image retrieval (SelaVPR-style ViT features) over cropped satellite tiles followed by registration with SIFT+RANSAC or SuperPoint+SuperGlue.
 - [KF-HomoVAL](../../catalog/repos/lizhipro__kf-homoval.md) - fit: medium - 6-DoF absolute visual localization for UAVs built on deep homography estimation between the drone view and a reference map, smoothed with a Kalman filter.
-- [ScalLoc](../../catalog/repos/floralhercules__scalloc.md) - fit: medium - Continuous geo-localization of oblique thermal UAV sequences against a 2D satellite map (VGGT reconstruction + MINIMA-RoMa matching), with the Thermal-Oblique dataset: 216 trajectories, 28,112 frames.
 - [UAVM 2024 challenge](../../catalog/repos/wtyhub__uavm2024.md) - fit: medium - Page for the ACM MM 2024 multi-weather drone-satellite matching challenge, listing team repos.
 - [Loc-NeRF](../../catalog/repos/mit-spark__loc-nerf.md) - fit: low - Monte Carlo localization of a camera against a neural radiance field map.
 - [CrossLoc](../../catalog/repos/topo-epfl__crossloc.md) - fit: low - CVPR 2022 cross-modal visual representation learning for absolute camera localization of aerial imagery, trained largely on synthetic data rendered from geodata.
@@ -94,8 +94,8 @@ Matching UAV/ground imagery to satellite orthophotos or maps for absolute positi
 - [Learning Where to Look](../../catalog/repos/rvp-group__learning-where-to-look.md) - fit: low - Code for self-supervised viewpoint selection for active visual localization against a Structure-from-Motion model, with an MLP that predicts the best viewing direction per location.
 - [SWA-PF](../../catalog/repos/yuanjiayuuu__swa-pf.md) - fit: low - Semantic-weighted adaptive particle filter for 4-DoF UAV localization against satellite maps, with the MAFS dataset.
 - [Seasonally invariant transform (visual TRN)](../../catalog/repos/connorlee77__seasonally-invariant-image-transform.md) - fit: low - Training code for a learned image transform that makes aerial imagery robust to seasonal appearance change for visual terrain-relative navigation.
-- [WELN](../../catalog/repos/koorter__weln.md) - fit: low - Siamese-network solution to the ACM MM 2024 multi-environment drone-satellite matching challenge.
 - [MLPN (UAVM 2023 entry)](../../catalog/repos/hrli97__mlpn_workshop.md) - fit: low - Team solution for the ACM MM 2023 drone-satellite matching challenge, 4th on the leaderboard (R@1 92.77).
+- [WELN](../../catalog/repos/koorter__weln.md) - fit: low - Siamese-network solution to the ACM MM 2024 multi-environment drone-satellite matching challenge.
 - [DPN (UAVM 2023 entry)](../../catalog/repos/huhu246__dpn.md) - fit: low - Submission for the ACM MM 2023 drone-satellite matching challenge.
 - [CELL](../../catalog/repos/panagiotisq__cell.md) - fit: low - Event camera localization in prior lidar maps with confidence weighting.
 

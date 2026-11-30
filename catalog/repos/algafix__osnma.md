@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 52 | Python | EUPL-1.2 | 2026-10-14 | False | active-research | high |
+| 53 | Python | EUPL-1.2 | 2026-10-14 | False | active-research | high |
 
 Python implementation of the Galileo OSNMA receiver protocol: verifies TESLA key chains and MACs on navigation data from several input formats (u-blox, Septentrio, GNSS-SDR, files).
 
@@ -57,4 +57,4 @@ Python implementation of the Galileo OSNMA receiver protocol: verifies TESLA key
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

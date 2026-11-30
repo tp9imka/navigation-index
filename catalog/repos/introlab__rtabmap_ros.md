@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,561 | C++ | BSD-3-Clause | 2026-11-22 | False | production | high |
+| 1,567 | C++ | BSD-3-Clause | 2026-11-25 | False | production | high |
 
 ROS and ROS 2 integration for RTAB-Map, exposing SLAM, localization and odometry nodes.
 
@@ -35,4 +35,4 @@ ROS and ROS 2 integration for RTAB-Map, exposing SLAM, localization and odometry
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

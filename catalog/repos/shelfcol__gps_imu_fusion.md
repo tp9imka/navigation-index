@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 155 | C++ | ? | 2022-04-09 | False | educational | low |
+| 154 | C++ | ? | 2022-04-09 | False | educational | low |
 
 GPS/IMU fusion examples derived from zm0612/eskf-gps-imu-fusion, implementing an EKF, the original ESKF and a Sola-style quaternion ESKF, plus an observability analysis; UKF is only listed as TODO. Docs in Chinese.
 
@@ -28,4 +28,4 @@ GPS/IMU fusion examples derived from zm0612/eskf-gps-imu-fusion, implementing an
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

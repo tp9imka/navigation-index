@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 68 | C++ | GPL-3.0 | 2025-07-21 | False | research-prototype | low |
+| 69 | C++ | GPL-3.0 | 2025-07-21 | False | research-prototype | low |
 
 Localisation-aware quadrotor planner for unknown, feature-poor environments (IROS 2025): it allocates camera attention between exploration and feature-rich regions so VIO keeps tracking during navigation.
 
@@ -31,4 +31,4 @@ Localisation-aware quadrotor planner for unknown, feature-poor environments (IRO
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

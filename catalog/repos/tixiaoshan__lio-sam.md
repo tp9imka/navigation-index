@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4,983 | C++ | BSD-3-Clause | 2026-11-19 | False | research-prototype | high |
+| 4,990 | C++ | BSD-3-Clause | 2026-11-27 | False | research-prototype | high |
 
 Tightly coupled LiDAR-inertial odometry via factor-graph smoothing, with optional GPS factors and loop closure.
 
@@ -43,4 +43,4 @@ Tightly coupled LiDAR-inertial odometry via factor-graph smoothing, with optiona
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

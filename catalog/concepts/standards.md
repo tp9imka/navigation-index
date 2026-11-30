@@ -27,8 +27,8 @@ ICDs, STANAGs, RTCM, NMEA, MAVLink, CoT, ASTERIX, interoperability specs.
 - [pyModeS](../../catalog/repos/junzis__pymodes.md) - fit: high - Python decoder for Mode S and ADS-B messages including Comm-B / EHS fields, with live streaming tools.
 - [OpenDroneID Android receiver](../../catalog/repos/opendroneid__receiver-android.md) - fit: high - Example Android app that listens for Remote ID broadcasts over Bluetooth 4/5 and Wi-Fi Beacon/NaN and shows drones and operators on a map.
 - [Open Drone ID Core C](../../catalog/repos/opendroneid__opendroneid-core-c.md) - fit: high - Reference C library for encoding and decoding ASTM F3411 / ASD-STAN Remote ID messages (location, operator, system, auth) for Bluetooth and Wi-Fi broadcast.
-- [PyTAK](../../catalog/repos/snstac__pytak.md) - fit: high - Python asyncio package for TAK integration: CoT send/receive over TCP, UDP, TLS and multicast, with helpers for building events.
 - [ArduRemoteID](../../catalog/repos/ardupilot__arduremoteid.md) - fit: high - ESP32-based Remote ID transmitter firmware implementing ASTM F3411 broadcast (Bluetooth and Wi-Fi) fed from MAVLink or DroneCAN.
+- [PyTAK](../../catalog/repos/snstac__pytak.md) - fit: high - Python asyncio package for TAK integration: CoT send/receive over TCP, UDP, TLS and multicast, with helpers for building events.
 - [pyubx2](../../catalog/repos/semuconsulting__pyubx2.md) - fit: high - Python library for parsing and generating u-blox UBX protocol messages, including configuration (CFG-VALSET) and raw measurement (RXM-RAWX) messages.
 - [mgrs (Python)](../../catalog/repos/hobuinc__mgrs.md) - fit: high - Python library converting between latitude/longitude and MGRS grid references, built on NGA GEOTRANS 3.10 (now a Rust port exposed through a pybind11 extension).
 - [pyrtcm](../../catalog/repos/semuconsulting__pyrtcm.md) - fit: high - Python parser for RTCM 3 messages (MSM observations, station info, ephemerides, SSR).

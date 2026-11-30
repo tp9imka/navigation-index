@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 280 | Python | GPL-3.0 | 2023-09-19 | False | research-prototype | low |
+| 279 | Python | GPL-3.0 | 2023-09-19 | False | research-prototype | low |
 
 UZH RPG code fusing a learned inertial displacement model with an EKF for drone racing state estimation.
 
@@ -31,4 +31,4 @@ UZH RPG code fusing a learned inertial displacement model with an EKF for drone 
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

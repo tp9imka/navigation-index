@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 163 | Python | MIT | 2026-03-15 | False | research-prototype | medium |
+| 167 | Python | MIT | 2026-03-15 | False | research-prototype | medium |
 
 ICCV 2023 visual place recognition training method for viewpoint-robust descriptors.
 
@@ -34,4 +34,4 @@ ICCV 2023 visual place recognition training method for viewpoint-robust descript
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

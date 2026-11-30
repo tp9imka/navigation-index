@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 6,829 | Java | Apache-2.0 | 2026-11-20 | False | production | medium |
+| 6,838 | Java | Apache-2.0 | 2026-11-26 | False | production | medium |
 
 Java OSM routing engine usable as library or server, with custom models for per-request costing and map matching.
 
@@ -29,4 +29,4 @@ Java OSM routing engine usable as library or server, with custom models for per-
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

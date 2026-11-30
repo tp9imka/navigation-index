@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 667 | C++ | MIT | 2026-11-21 | False | active-research | low |
+| 671 | C++ | MIT | 2026-11-29 | False | active-research | low |
 
 Dockerized harness to simulate and deploy PX4, ArduPilot and Betaflight drones with ROS 2, YOLO and lidar odometry (KISS-ICP), with a steppable gymnasium interface and Jetson deployment images.
 
@@ -26,4 +26,4 @@ Dockerized harness to simulate and deploy PX4, ArduPilot and Betaflight drones w
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

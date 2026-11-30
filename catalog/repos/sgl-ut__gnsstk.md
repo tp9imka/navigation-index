@@ -25,4 +25,4 @@ C++ library (successor to GPSTk) from UT Austin ARL for GNSS data formats, time 
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

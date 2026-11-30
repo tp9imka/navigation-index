@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 260 | C++ | ? | 2024-07-19 | False | research-prototype | low |
+| 259 | C++ | ? | 2024-07-19 | False | research-prototype | low |
 
 Quadrotor navigation that merges planning and control: a light A*-style front end builds a safe flight corridor and a 100 Hz linear MPC tracks toward the goal with the corridor as hard constraints, outputting body rates and thrust. Ships a simulator.
 
@@ -31,4 +31,4 @@ Quadrotor navigation that merges planning and control: a light A*-style front en
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

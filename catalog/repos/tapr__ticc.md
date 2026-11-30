@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 51 | C++ | MIT | 2026-11-02 | False | production | medium |
+| 52 | C++ | MIT | 2026-11-02 | False | production | medium |
 
 Firmware and design files for TAPR's Arduino-based sub-nanosecond time interval counter, used to compare 1PPS outputs.
 
@@ -30,4 +30,4 @@ Firmware and design files for TAPR's Arduino-based sub-nanosecond time interval 
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 662 | Python | AGPL-3.0 | 2026-11-22 | False | active-research | medium |
+| 664 | Python | AGPL-3.0 | 2026-11-29 | False | active-research | medium |
 
 Actively developed fork of OpenWebRX adding decoders, bookmarks and packaging improvements.
 
@@ -28,4 +28,4 @@ Actively developed fork of OpenWebRX adding decoders, bookmarks and packaging im
 
 _Indexed by lane(s): defense-context_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

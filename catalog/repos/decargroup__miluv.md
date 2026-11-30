@@ -40,4 +40,4 @@ Python devkit for MILUV, a multi-UAV indoor localization dataset with UWB rangin
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

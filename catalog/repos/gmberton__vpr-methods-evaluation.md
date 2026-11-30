@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 206 | Python | MIT | 2026-08-13 | False | active-research | high |
+| 208 | Python | MIT | 2026-08-13 | False | active-research | high |
 
 Wrapper exposing many state-of-the-art place recognition models behind one interface so you can switch models with one parameter.
 
@@ -46,4 +46,4 @@ Wrapper exposing many state-of-the-art place recognition models behind one inter
 
 _Indexed by lane(s): alt-nav, sim-data_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 3 | Python | ? | 2026-11-06 | False | research-prototype | high |
+| 4 | Python | ? | 2026-11-06 | False | research-prototype | high |
 
 DLR Python package extending the Dubins airplane method: 3D fixed-wing trajectories built from trochoidal or circular turns and straight segments that respect flight-performance limits in uniform wind.
 
@@ -31,4 +31,4 @@ DLR Python package extending the Dubins airplane method: 3D fixed-wing trajector
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

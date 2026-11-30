@@ -21,13 +21,13 @@ Evaluation code for NaVid and Uni-NaVid, video-based VLMs that plan the next nav
 ## Related
 
 - integrates_with: [NaVid: Video-based VLM Plans the Next Step for Vision-and-Language Navigation](../../catalog/resources/navid-vln-2024.md)
-- alternative_to: [InternNav](../../catalog/repos/internrobotics__internnav.md)
+- alternative_to: [InternNav](../../catalog/repos/sage-physicalai__internnav.md)
 
 ## Referenced by
 
-- [InternNav](../../catalog/repos/internrobotics__internnav.md) (alternative_to)
+- [InternNav](../../catalog/repos/sage-physicalai__internnav.md) (alternative_to)
 - [NaVid: Video-based VLM Plans the Next Step for Vision-and-Language Navigation](../../catalog/resources/navid-vln-2024.md) (has_code)
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

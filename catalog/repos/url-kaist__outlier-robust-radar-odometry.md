@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 215 | C++ | GPL-3.0 | 2025-03-27 | False | research-prototype | medium |
+| 216 | C++ | GPL-3.0 | 2025-03-27 | False | research-prototype | medium |
 
 Outlier-robust radar odometry using graduated non-convexity-style estimation on radar feature correspondences (ICRA 2023).
 
@@ -32,4 +32,4 @@ Outlier-robust radar odometry using graduated non-convexity-style estimation on 
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

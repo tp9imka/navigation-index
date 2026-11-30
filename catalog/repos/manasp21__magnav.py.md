@@ -34,4 +34,4 @@ Community Python port of MIT's MagNav.jl: loads flight, INS and magnetometer dat
 
 _Indexed by lane(s): alt-nav, defense-context_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

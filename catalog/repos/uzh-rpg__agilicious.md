@@ -30,4 +30,4 @@ Public front page of the UZH Agilicious quadrotor hardware and software stack fo
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

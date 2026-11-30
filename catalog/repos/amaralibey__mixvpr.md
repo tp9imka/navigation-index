@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 338 | Python | ? | 2024-06-13 | False | research-prototype | medium |
+| 339 | Python | ? | 2024-06-13 | False | research-prototype | medium |
 
 WACV 2023 place recognition descriptor built by MLP feature mixing; lightweight and fast.
 
@@ -33,4 +33,4 @@ WACV 2023 place recognition descriptor built by MLP feature mixing; lightweight 
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

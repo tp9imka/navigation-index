@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 131 | C++ | BSD-3-Clause | 2026-10-01 | False | active-research | medium |
+| 132 | C++ | BSD-3-Clause | 2026-10-01 | False | active-research | medium |
 
 Tightly coupled sliding-window factor-graph fusion of IMU with LiDAR (geometric and photometric), radar radial-speed factors and external odometry such as VIO.
 
@@ -28,4 +28,4 @@ Tightly coupled sliding-window factor-graph fusion of IMU with LiDAR (geometric 
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

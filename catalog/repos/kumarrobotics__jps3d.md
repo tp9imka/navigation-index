@@ -33,4 +33,4 @@ C++ Jump Point Search on 2D and 3D occupancy grids, plus a distance-map planner 
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

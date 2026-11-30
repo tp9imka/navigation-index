@@ -28,4 +28,4 @@ Monitoring tool for NVIDIA Jetson: CPU/GPU load, clocks, temperatures, power rai
 
 _Indexed by lane(s): flight-embedded_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

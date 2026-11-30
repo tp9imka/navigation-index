@@ -30,4 +30,4 @@ Python implementation of SO2, SE2, SO3 and SE3 matrix Lie groups with numpy and 
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

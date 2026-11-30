@@ -32,4 +32,4 @@ ADMM-based convex MPC solver small enough for microcontrollers, with Python bind
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

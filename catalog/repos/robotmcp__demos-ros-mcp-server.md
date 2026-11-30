@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 8 | C++ | Apache-2.0 | 2026-07-09 | False | educational | medium |
+| 9 | C++ | Apache-2.0 | 2026-07-09 | False | educational | medium |
 
 Standalone demos for driving robots with natural language through the ROS MCP server: a Tugbot in a Gazebo warehouse, a Unitree Go2 with the CHAMP controller, a PX4 drone via MAVROS (Gazebo and real hardware) and TurtleBot3 in Ignition Gazebo.
 
@@ -28,4 +28,4 @@ Standalone demos for driving robots with natural language through the ROS MCP se
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

@@ -24,4 +24,4 @@ ROS wrapper and visualisation for the DecompUtil convex decomposition.
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

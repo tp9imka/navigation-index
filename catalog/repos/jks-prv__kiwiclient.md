@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 99 | Python | ? | 2026-08-03 | False | production | medium |
+| 99 | Python | ? | 2026-11-28 | False | production | medium |
 
 Python clients for KiwiSDR receivers, including recorders that save IQ with GNSS timestamps from the receiver.
 
@@ -28,4 +28,4 @@ Python clients for KiwiSDR receivers, including recorders that save IQ with GNSS
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

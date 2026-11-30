@@ -24,4 +24,4 @@ Inertial network from RNIN-VIO (ISMAR 2021) that regresses displacement and unce
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

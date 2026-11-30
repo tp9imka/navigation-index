@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 11 | Jupyter Notebook | MIT | 2024-05-17 | False | research-prototype | medium |
+| 12 | Jupyter Notebook | MIT | 2024-05-17 | False | research-prototype | medium |
 
 Modern-backbone efficient geo-localization solution for UAVM 2023 including distillation training.
 
@@ -28,4 +28,4 @@ Modern-backbone efficient geo-localization solution for UAVM 2023 including dist
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

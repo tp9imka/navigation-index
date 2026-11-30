@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 37 | Python | Apache-2.0 | 2026-10-27 | False | active-research | medium |
+| 38 | Python | Apache-2.0 | 2026-10-27 | False | active-research | medium |
 
 Decodes DJI DroneID (OcuSync 2.0) frames from SDR I/Q recordings, building on proto17's reverse engineering and Kismet.
 
@@ -40,4 +40,4 @@ Decodes DJI DroneID (OcuSync 2.0) frames from SDR I/Q recordings, building on pr
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

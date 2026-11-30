@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1 | C | MIT | 2026-10-09 | False | research-prototype | low |
+| 2 | C | MIT | 2026-11-25 | False | research-prototype | low |
 
 Event camera localization in prior lidar maps with confidence weighting.
 
@@ -20,4 +20,4 @@ Event camera localization in prior lidar maps with confidence weighting.
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

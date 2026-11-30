@@ -31,4 +31,4 @@ Daemon that disciplines the oscillator on the Orolia (Safran) Atomic Reference T
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

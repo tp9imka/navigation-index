@@ -24,4 +24,4 @@ GRU network that estimates multirotor flight speed from thermal anemometer readi
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

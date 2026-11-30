@@ -30,8 +30,8 @@ LiDAR(-inertial) odometry, scan matching, LiDAR mapping.
 - [evo](../../catalog/repos/michaelgrupp__evo.md) - fit: high - Python package and CLI for evaluating odometry and SLAM trajectories (ATE/RPE, alignment, plotting) in TUM, KITTI, EuRoC and ROS bag formats.
 - [RTAB-Map](../../catalog/repos/introlab__rtabmap.md) - fit: high - Graph-based SLAM library and app supporting RGB-D, stereo and LiDAR, with memory management for large-scale loop closure and map reuse.
 - [KISS-ICP](../../catalog/repos/prbonn__kiss-icp.md) - fit: high - Minimal LiDAR odometry based on point-to-point ICP with adaptive thresholding, working across sensors with few parameters.
-- [FAST_LIO_LOCALIZATION](../../catalog/repos/hviktortsoi__fast_lio_localization.md) - fit: high - Relocalization in a prebuilt map using FAST-LIO odometry plus global scan-to-map registration.
 - [small_gicp](../../catalog/repos/koide3__small_gicp.md) - fit: high - Efficient, parallel point-cloud registration library (GICP, ICP variants) with C++ and Python APIs.
+- [FAST_LIO_LOCALIZATION](../../catalog/repos/hviktortsoi__fast_lio_localization.md) - fit: high - Relocalization in a prebuilt map using FAST-LIO odometry plus global scan-to-map registration.
 - [livox_ros_driver2](../../catalog/repos/livox-sdk__livox_ros_driver2.md) - fit: high - ROS 1/ROS 2 driver for Livox LiDARs such as Mid-360 and HAP.
 - [RKO-LIO](../../catalog/repos/prbonn__rko_lio.md) - fit: high - LiDAR-inertial odometry aiming to work without sensor-specific modelling or heavy tuning.
 - [KISS-SLAM](../../catalog/repos/prbonn__kiss-slam.md) - fit: high - LiDAR SLAM that adds loop closure and pose-graph optimization on top of KISS-ICP odometry.

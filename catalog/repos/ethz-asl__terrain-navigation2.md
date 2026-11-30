@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 59 | C++ | BSD-3-Clause | 2026-10-02 | False | active-research | medium |
+| 60 | C++ | BSD-3-Clause | 2026-10-02 | False | active-research | medium |
 
 ROS 2 port of ETH's safe low-altitude fixed-wing planner for steep terrain: RRT* in Dubins-airplane space over a DEM, with terrain-clearance and circle-of-safety constraints.
 
@@ -36,4 +36,4 @@ ROS 2 port of ETH's safe low-altitude fixed-wing planner for steep terrain: RRT*
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

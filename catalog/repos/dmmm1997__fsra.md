@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 122 | Python | ? | 2024-03-07 | False | research-prototype | medium |
+| 123 | Python | ? | 2024-03-07 | False | research-prototype | medium |
 
 Transformer-based feature segmentation and region alignment for drone-to-satellite geo-localization (TCSVT 2022).
 
@@ -28,4 +28,4 @@ Transformer-based feature segmentation and region alignment for drone-to-satelli
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

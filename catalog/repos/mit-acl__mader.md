@@ -30,4 +30,4 @@ MIT ACL decentralized and asynchronous trajectory planner for multiple UAVs in d
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

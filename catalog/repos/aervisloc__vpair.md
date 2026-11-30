@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 61 | None | ? | 2026-11-01 | False | active-research | medium |
+| 62 | None | ? | 2026-11-01 | False | active-research | medium |
 
 Repo for VPAIR, an aerial visual place recognition dataset matching low-altitude flight imagery to reference orthophotos.
 
@@ -43,4 +43,4 @@ Repo for VPAIR, an aerial visual place recognition dataset matching low-altitude
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

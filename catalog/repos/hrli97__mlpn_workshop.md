@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 5 | Python | MIT | 2023-07-17 | False | research-prototype | low |
+| 6 | Python | MIT | 2023-07-17 | False | research-prototype | low |
 
 Team solution for the ACM MM 2023 drone-satellite matching challenge, 4th on the leaderboard (R@1 92.77).
 
@@ -28,4 +28,4 @@ Team solution for the ACM MM 2023 drone-satellite matching challenge, 4th on the
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 5 | C++ | ? | 2026-07-06 | False | active-research | high |
+| 6 | C++ | ? | 2026-07-06 | False | active-research | high |
 
 Galileo E1-B/E5b signal simulator with OSNMA authentication data embedded, configurable OSNMA parameters and USRP or file output, tested against GNSS-SDR and OSNMAlib.
 
@@ -47,4 +47,4 @@ Galileo E1-B/E5b signal simulator with OSNMA authentication data embedded, confi
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

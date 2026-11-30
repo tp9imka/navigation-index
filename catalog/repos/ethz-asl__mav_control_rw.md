@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 458 | C | Apache-2.0 | 2019-09-05 | False | archived | low |
+| 460 | C | Apache-2.0 | 2019-09-05 | False | archived | low |
 
 Linear and nonlinear MPC position controllers for rotary-wing MAVs with disturbance observers, packaged for ROS 1 and RotorS.
 
@@ -30,4 +30,4 @@ Linear and nonlinear MPC position controllers for rotary-wing MAVs with disturba
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

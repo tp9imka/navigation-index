@@ -30,4 +30,4 @@ Visual-inertial-dynamics odometry: adds a thrust-model (from measured rotor spee
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

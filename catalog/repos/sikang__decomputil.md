@@ -34,4 +34,4 @@ Header-only C++ library that grows convex polytopes (safe flight corridors) arou
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

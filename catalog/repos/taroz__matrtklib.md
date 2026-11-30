@@ -25,4 +25,4 @@ MATLAB wrapper exposing RTKLIB functions and data structures (observations, navi
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

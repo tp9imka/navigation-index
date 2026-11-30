@@ -38,4 +38,4 @@ Symmetry-preserving (invariant) state estimation library from University of Mich
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

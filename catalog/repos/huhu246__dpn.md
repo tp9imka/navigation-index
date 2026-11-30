@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4 | Python | ? | 2023-07-11 | False | research-prototype | low |
+| 5 | Python | ? | 2023-07-11 | False | research-prototype | low |
 
 Submission for the ACM MM 2023 drone-satellite matching challenge.
 
@@ -28,4 +28,4 @@ Submission for the ACM MM 2023 drone-satellite matching challenge.
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

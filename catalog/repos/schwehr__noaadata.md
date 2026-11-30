@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 47 | Python | NOASSERTION | 2026-10-26 | False | production | low |
+| 47 | Python | NOASSERTION | 2026-11-27 | False | production | low |
 
 Pure-Python AIS decode and encode library from a long-time AIS researcher, with message definitions and utilities for working with NOAA and coastal AIS data.
 
@@ -30,4 +30,4 @@ Pure-Python AIS decode and encode library from a long-time AIS researcher, with 
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

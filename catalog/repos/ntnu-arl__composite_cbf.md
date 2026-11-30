@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 15 | C++ | BSD-3-Clause | 2026-05-26 | False | active-research | medium |
+| 16 | C++ | BSD-3-Clause | 2026-05-26 | False | active-research | medium |
 
 ROS implementation of the composite CBF safety filter that combines many range points into one barrier.
 
@@ -33,4 +33,4 @@ ROS implementation of the composite CBF safety filter that combines many range p
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

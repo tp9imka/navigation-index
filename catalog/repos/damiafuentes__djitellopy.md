@@ -29,4 +29,4 @@ Python wrapper around the official Tello UDP text SDK: takeoff, relative moves, 
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

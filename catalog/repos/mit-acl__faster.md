@@ -33,4 +33,4 @@ Receding-horizon multirotor planner for unknown environments that optimises a fa
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

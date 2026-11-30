@@ -24,4 +24,4 @@ Templated C++ unscented Kalman filter library for state and parameter estimation
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

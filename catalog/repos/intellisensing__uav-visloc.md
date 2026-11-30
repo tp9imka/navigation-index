@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 300 | Python | ? | 2024-05-22 | False | active-research | high |
+| 301 | Python | ? | 2024-05-22 | False | active-research | high |
 
 Large-scale dataset of real UAV flight imagery with satellite reference maps for UAV visual localization across varied terrain.
 
@@ -48,4 +48,4 @@ Large-scale dataset of real UAV flight imagery with satellite reference maps for
 
 _Indexed by lane(s): alt-nav, sim-data_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

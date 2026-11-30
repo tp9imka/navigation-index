@@ -35,4 +35,4 @@ EKF-based radar-inertial odometry using 4D mmWave radar ego-velocity measurement
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

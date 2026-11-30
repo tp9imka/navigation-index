@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 16 | Jupyter Notebook | MIT | 2026-01-12 | False | research-prototype | medium |
+| 17 | Jupyter Notebook | MIT | 2026-01-12 | False | research-prototype | medium |
 
 Notebooks and MATLAB feature extractors for drone detection and identification on DroneRF: PSD, MFCC and time-domain features with XGBoost, a 1D-CNN and a CNN+XGBoost hybrid.
 
@@ -24,4 +24,4 @@ Notebooks and MATLAB feature extractors for drone detection and identification o
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

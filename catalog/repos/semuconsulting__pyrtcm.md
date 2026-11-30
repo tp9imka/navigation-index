@@ -38,4 +38,4 @@ Python parser for RTCM 3 messages (MSM observations, station info, ephemerides, 
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

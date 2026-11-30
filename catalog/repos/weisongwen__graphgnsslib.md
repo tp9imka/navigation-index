@@ -32,4 +32,4 @@ Open-source GNSS positioning and RTK package using factor graph optimization, bu
 
 _Indexed by lane(s): gnss, ins-fusion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 25 | Python | MIT | 2026-08-31 | False | research-prototype | high |
+| 26 | Python | MIT | 2026-08-31 | False | research-prototype | high |
 
 MCP server bridging an LLM to a drone over MAVLink, exposing arming, takeoff, waypoint and telemetry tools via MAVSDK.
 
@@ -43,4 +43,4 @@ MCP server bridging an LLM to a drone over MAVLink, exposing arming, takeoff, wa
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

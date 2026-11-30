@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 271 | JavaScript | GPL-3.0 | 2026-08-05 | False | production | medium |
+| 272 | JavaScript | GPL-3.0 | 2026-08-05 | False | production | medium |
 
 Browser-based viewer for ArduPilot DataFlash (.bin) and MAVLink telemetry (.tlog) logs, also DJI .txt logs, with 3D replay and plotting.
 
@@ -29,4 +29,4 @@ Browser-based viewer for ArduPilot DataFlash (.bin) and MAVLink telemetry (.tlog
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

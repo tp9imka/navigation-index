@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 26 | Python | Apache-2.0 | 2026-10-15 | False | research-prototype | medium |
+| 28 | Python | Apache-2.0 | 2026-10-15 | False | research-prototype | medium |
 
 Zero-shot UAV thermal geo-localization against satellite imagery without thermal-specific training.
 
@@ -29,4 +29,4 @@ Zero-shot UAV thermal geo-localization against satellite imagery without thermal
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

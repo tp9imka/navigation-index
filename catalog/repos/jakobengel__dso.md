@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,461 | C++ | GPL-3.0 | 2024-02-23 | False | research-prototype | low |
+| 2,459 | C++ | GPL-3.0 | 2024-02-23 | False | research-prototype | low |
 
 Direct monocular visual odometry that optimizes photometric error over a sparse set of pixels with joint photometric calibration.
 
@@ -28,4 +28,4 @@ Direct monocular visual odometry that optimizes photometric error over a sparse 
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

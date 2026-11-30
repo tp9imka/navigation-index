@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 59 | C | ? | 2026-10-20 | False | active-research | low |
+| 60 | C | ? | 2026-10-20 | False | active-research | low |
 
 Bitcraze examples for the Crazyflie AI-deck GAP8 processor: camera streaming over WiFi and small onboard CNN inference.
 
@@ -24,4 +24,4 @@ Bitcraze examples for the Crazyflie AI-deck GAP8 processor: camera streaming ove
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

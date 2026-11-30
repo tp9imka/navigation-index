@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 37 | C++ | ? | 2026-08-27 | False | research-prototype | medium |
+| 38 | C++ | ? | 2026-08-27 | False | research-prototype | medium |
 
 C++ monocular VIO: ORB features tracked with Lucas-Kanade flow, parallax-based keyframes, essential-matrix initialisation then PnP, IMU preintegration, least-squares scale and gravity estimation, and a 15-state error-state Kalman filter. Built on OpenCV 4.6 and Eigen 3.4. Companion to a Russian Habr article.
 
@@ -37,4 +37,4 @@ C++ monocular VIO: ORB features tracked with Lucas-Kanade flow, parallax-based k
 
 _Indexed by lane(s): ua-ru-round2_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

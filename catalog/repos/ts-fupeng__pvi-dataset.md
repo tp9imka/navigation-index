@@ -25,4 +25,4 @@ Dataset combining stereo camera, IMU, polarization camera and high-precision GPS
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

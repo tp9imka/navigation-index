@@ -29,4 +29,4 @@ Minimal simulation models and tooling for Crazyflie in Webots and Gazebo; the RE
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

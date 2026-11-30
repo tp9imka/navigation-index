@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 272 | Jupyter Notebook | MIT | 2025-01-14 | False | research-prototype | low |
+| 271 | Jupyter Notebook | MIT | 2025-01-14 | False | research-prototype | low |
 
 Code for LM-Nav, which composes a language model, CLIP and a visual navigation model to follow natural-language route instructions without language-annotated robot data.
 
@@ -30,4 +30,4 @@ Code for LM-Nav, which composes a language model, CLIP and a visual navigation m
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

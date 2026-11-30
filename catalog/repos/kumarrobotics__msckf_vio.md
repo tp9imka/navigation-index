@@ -29,4 +29,4 @@ Stereo multi-state constraint Kalman filter VIO designed for fast autonomous fli
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

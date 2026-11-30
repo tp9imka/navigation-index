@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 753 | C++ | BSD-3-Clause | 2024-04-10 | True | archived | low |
+| 754 | C++ | BSD-3-Clause | 2024-04-10 | True | archived | low |
 
 Archived ROS nodes for local planning, global planning and safe landing using depth sensors with PX4.
 
@@ -29,4 +29,4 @@ Archived ROS nodes for local planning, global planning and safe landing using de
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._

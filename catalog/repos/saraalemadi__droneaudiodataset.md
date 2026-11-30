@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 127 |  | NOASSERTION | 2026-10-04 | False | research-prototype | low |
+| 128 |  | NOASSERTION | 2026-10-04 | False | research-prototype | low |
 
 Indoor recordings of drone propeller noise augmented with noise clips, organised for binary and multiclass audio drone detection.
 
@@ -24,4 +24,4 @@ Indoor recordings of drone propeller noise augmented with noise clips, organised
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-23._
+_GitHub metadata fetched 2026-11-30._
