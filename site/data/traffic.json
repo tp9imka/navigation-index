@@ -3,13 +3,13 @@
  "generated_by": "tools/traffic.py",
  "repo": "tp9imka/navigation-index",
  "since": "2026-11-16",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "totals": {
-  "clones": 212,
+  "clones": 247,
   "views": 93
  },
  "window_14d": {
-  "unique_cloners": 86,
+  "unique_cloners": 101,
   "unique_visitors": 12
  },
  "stars": 0,
@@ -17,7 +17,7 @@
  "referrers_14d": [
   {
    "referrer": "navigation-index.pages.dev",
-   "count": 3,
+   "count": 1,
    "uniques": 1
   }
  ],
@@ -126,6 +126,13 @@
    "unique_cloners": 4,
    "views": 51,
    "unique_visitors": 8
+  },
+  {
+   "date": "2026-12-01",
+   "clones": 35,
+   "unique_cloners": 19,
+   "views": 0,
+   "unique_visitors": 0
   }
  ]
 }
