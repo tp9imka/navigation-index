@@ -36,4 +36,4 @@ Original reverse engineering of DJI DroneID with MATLAB/Octave scripts that demo
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

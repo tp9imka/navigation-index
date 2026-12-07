@@ -18,6 +18,6 @@ Feature table comparing chrony, ntpd, NTPsec, OpenNTPD and others on NTS, hardwa
 
 - explains: [chrony](../../catalog/repos/gitlab.com__chrony__chrony.md)
 - explains: [NTPsec](../../catalog/repos/gitlab.com__ntpsec__ntpsec.md)
-- explains: [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md)
+- explains: [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md)
 
 _Indexed by lane(s): timing_

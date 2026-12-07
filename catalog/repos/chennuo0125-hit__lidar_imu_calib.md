@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 583 | C++ | ? | 2021-05-26 | False | archived | low |
+| 584 | C++ | ? | 2021-05-26 | False | archived | low |
 
 Automatic calibration of the extrinsic rotation between a 3D LiDAR and an IMU.
 
@@ -29,4 +29,4 @@ Automatic calibration of the extrinsic rotation between a 3D LiDAR and an IMU.
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

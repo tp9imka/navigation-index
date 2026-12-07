@@ -30,4 +30,4 @@ Archive of Lars Walenius' Arduino GPSDO from the EEVblog forum: a PI loop with a
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 102 | JavaScript | ? | 2026-10-26 | False | production | medium |
+| 102 | JavaScript | ? | 2026-11-30 | False | production | medium |
 
 Web application showing current GNSS satellite positions (sky plot) for a location and time across constellations.
 
@@ -20,4 +20,4 @@ Web application showing current GNSS satellite positions (sky plot) for a locati
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

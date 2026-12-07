@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 413 | Python | NOASSERTION | 2023-08-08 | False | research-prototype | medium |
+| 414 | Python | NOASSERTION | 2023-08-08 | False | research-prototype | medium |
 
 Tight Learned Inertial Odometry: a network regresses displacement and uncertainty from IMU windows, fused in a stochastic-cloning EKF.
 
@@ -41,4 +41,4 @@ Tight Learned Inertial Odometry: a network regresses displacement and uncertaint
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

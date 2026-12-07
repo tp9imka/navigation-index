@@ -75,8 +75,8 @@ Matching UAV/ground imagery to satellite orthophotos or maps for absolute positi
 - [MuseNet](../../catalog/repos/wtyhub__musenet.md) - fit: medium - Multiple-environment self-adaptive network for aerial-view geo-localization under varied weather (Pattern Recognition 2024).
 - [SCC-Loc](../../catalog/repos/floralhercules__scc-loc.md) - fit: medium - Zero-shot UAV thermal geo-localization against satellite imagery without thermal-specific training.
 - [UASTHN](../../catalog/repos/arplaboratory__uasthn.md) - fit: medium - ICRA 2025 extension of STHN that adds uncertainty estimation to satellite-thermal homography, so the system can say when a fix is unreliable.
-- [UVDAR](../../catalog/repos/ctu-mrs__uvdar_core.md) - fit: medium - Mutual relative localization for UAV swarms using blinking ultraviolet LEDs and UV-sensitive cameras, from CTU MRS.
 - [SatNav](../../catalog/repos/eku127__satnav.md) - fit: medium - Scalable benchmark and platform for long-horizon UAV vision-language navigation built from satellite imagery (NeurIPS 2026 Datasets track).
+- [UVDAR](../../catalog/repos/ctu-mrs__uvdar_core.md) - fit: medium - Mutual relative localization for UAV swarms using blinking ultraviolet LEDs and UV-sensitive cameras, from CTU MRS.
 - [U2S-CVGL (scale-aware UAV-to-satellite)](../../catalog/repos/uav-avl__u2s-cvgl.md) - fit: medium - Scale-aware cross-view geo-localization method for matching UAV views to satellite imagery when the altitude-driven scale difference is unknown.
 - [UAVM 2023 challenge](../../catalog/repos/layumi__uavm2023.md) - fit: medium - Page for the ACM MM 2023 drone-satellite matching challenge on University-160k, listing team code repos and the leaderboard.
 - [MBEG](../../catalog/repos/reza-zhu__acmmm23-solution-mbeg.md) - fit: medium - Modern-backbone efficient geo-localization solution for UAVM 2023 including distillation training.

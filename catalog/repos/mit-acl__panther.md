@@ -31,4 +31,4 @@ Perception-aware trajectory planner for multirotors in dynamic environments: joi
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

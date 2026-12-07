@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 32 | C++ | ? | 2026-06-03 | False | active-research | low |
+| 32 | C++ | ? | 2026-12-03 | False | active-research | low |
 
 Pose-graph sensor fusion and self-calibration library on g2o with a catalogue of generic sensor models, used in UAV photogrammetry with raw inertial observations (Cucci, Skaloud).
 
@@ -24,4 +24,4 @@ Pose-graph sensor fusion and self-calibration library on g2o with a catalogue of
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,598 | C++ | Apache-2.0 | 2026-11-27 | False | production | high |
+| 1,609 | C++ | Apache-2.0 | 2026-12-07 | False | production | high |
 
 Current-generation Gazebo robotics simulator with pluggable physics, rendering and a large sensor library (IMU, GPS/NavSat, lidar, cameras, magnetometer, altimeter). Successor to Gazebo Classic.
 
@@ -55,4 +55,4 @@ Current-generation Gazebo robotics simulator with pluggable physics, rendering a
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

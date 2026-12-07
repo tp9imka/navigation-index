@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,224 | Python | MIT | 2026-11-21 | False | active-research | high |
+| 2,232 | Python | MIT | 2026-11-21 | False | active-research | high |
 
 Gymnasium environments on PyBullet for single and multi-agent quadcopter control and RL (formerly under utiasDSL).
 
@@ -48,4 +48,4 @@ Gymnasium environments on PyBullet for single and multi-agent quadcopter control
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 110 | Python | MIT | 2026-05-26 | False | active-research | high |
+| 111 | Python | MIT | 2026-05-26 | False | active-research | high |
 
 Python package for modelling and analysing inertial navigation systems: strapdown integration, error models, Kalman-filter aiding and sensor simulation.
 
@@ -45,4 +45,4 @@ Python package for modelling and analysing inertial navigation systems: strapdow
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

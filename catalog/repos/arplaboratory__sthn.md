@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 88 | Jupyter Notebook | MIT | 2026-05-16 | False | active-research | medium |
+| 88 | Jupyter Notebook | MIT | 2026-12-04 | False | active-research | medium |
 
 Deep homography estimation for aligning UAV thermal images to satellite maps (RA-L 2024), refining coarse geo-localization into precise alignment.
 
@@ -43,4 +43,4 @@ Deep homography estimation for aligning UAV thermal images to satellite maps (RA
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

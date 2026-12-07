@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 201 | C++ | BSD-3-Clause | 2026-09-21 | False | research-prototype | medium |
+| 202 | C++ | BSD-3-Clause | 2026-09-21 | False | research-prototype | medium |
 
 Algorithms for computing optical flow from a downward camera to produce velocity inputs for a position estimator.
 
@@ -29,4 +29,4 @@ Algorithms for computing optical flow from a downward camera to produce velocity
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

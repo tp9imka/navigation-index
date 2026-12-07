@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,748 | Python | BSD-3-Clause | 2026-11-28 | False | production | medium |
+| 1,754 | Python | BSD-3-Clause | 2026-12-06 | False | production | medium |
 
 Python battery modelling library: equivalent-circuit to electrochemical (SPM, DFN) lithium-ion models with parameter sets and fast solvers.
 
@@ -29,4 +29,4 @@ Python battery modelling library: equivalent-circuit to electrochemical (SPM, DF
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

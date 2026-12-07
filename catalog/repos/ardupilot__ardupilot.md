@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 16,451 | C++ | GPL-3.0 | 2026-11-29 | False | production | high |
+| 16,500 | C++ | GPL-3.0 | 2026-12-07 | False | production | high |
 
 GPL autopilot covering Copter, Plane (incl. QuadPlane VTOL), Rover, boats and ArduSub, plus AP_Periph CAN peripherals. EKF3 supports switchable source sets, so GNSS, optical flow, beacons, wheel odometry and external vision can be swapped in flight.
 
@@ -119,4 +119,4 @@ GPL autopilot covering Copter, Plane (incl. QuadPlane VTOL), Rover, boats and Ar
 
 _Indexed by lane(s): autopilots, domains-swarm_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

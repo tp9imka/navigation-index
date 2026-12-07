@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 48 | Python | ? | 2026-01-09 | False | educational | medium |
+| 49 | Python | ? | 2026-01-09 | False | educational | medium |
 
 Python 2D playground for a CBF-QP safety filter that minimally modifies a user command, with a disturbance-observer variant.
 
@@ -20,4 +20,4 @@ Python 2D playground for a CBF-QP safety filter that minimally modifies a user c
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

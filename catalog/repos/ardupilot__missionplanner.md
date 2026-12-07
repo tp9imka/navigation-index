@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,427 | C# | GPL-3.0 | 2026-11-29 | False | production | medium |
+| 2,432 | C# | GPL-3.0 | 2026-12-03 | False | production | medium |
 
 Windows-centric C#/.NET GCS for ArduPilot with deep parameter, log-analysis and mission tooling.
 
@@ -33,4 +33,4 @@ Windows-centric C#/.NET GCS for ArduPilot with deep parameter, log-analysis and 
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

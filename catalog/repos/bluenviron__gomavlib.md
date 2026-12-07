@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 203 | Go | MIT | 2026-11-29 | False | production | medium |
+| 205 | Go | MIT | 2026-12-06 | False | production | medium |
 
 Go MAVLink v1/v2 library with dialect generation and multiple transports.
 
@@ -30,4 +30,4 @@ Go MAVLink v1/v2 library with dialect generation and multiple transports.
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

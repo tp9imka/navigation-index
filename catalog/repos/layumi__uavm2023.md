@@ -34,4 +34,4 @@ Page for the ACM MM 2023 drone-satellite matching challenge on University-160k, 
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

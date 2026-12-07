@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 6,653 | Python | AGPL-3.0 | 2026-11-27 | False | production | high |
+| 6,673 | Python | AGPL-3.0 | 2026-12-01 | False | production | high |
 
 Photogrammetry toolkit that turns aerial images into orthophotos, point clouds, 3D models and DEMs.
 
@@ -32,4 +32,4 @@ Photogrammetry toolkit that turns aerial images into orthophotos, point clouds, 
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

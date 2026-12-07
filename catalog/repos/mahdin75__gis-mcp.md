@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 209 | Python | MIT | 2026-11-26 | False | active-research | high |
+| 210 | Python | MIT | 2026-11-26 | False | active-research | high |
 
 MCP server giving LLMs geospatial operations through Shapely, PyProj, GeoPandas and Rasterio: geometry ops, CRS transforms, distances and raster analysis, without a desktop GIS.
 
@@ -35,4 +35,4 @@ MCP server giving LLMs geospatial operations through Shapely, PyProj, GeoPandas 
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

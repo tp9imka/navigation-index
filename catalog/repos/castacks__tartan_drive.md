@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 128 | Python | MIT | 2026-02-10 | False | production | medium |
+| 129 | Python | MIT | 2026-02-10 | False | production | medium |
 
 Tools and utilities for the TartanDrive off-road driving dataset from CMU's AirLab, recorded on an ATV with multi-modal sensors.
 
@@ -33,4 +33,4 @@ Tools and utilities for the TartanDrive off-road driving dataset from CMU's AirL
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -28,4 +28,4 @@ Official code for Active Particle Filter Networks: a differentiable particle fil
 
 _Indexed by lane(s): innovation-pa-maneuvers_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

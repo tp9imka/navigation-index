@@ -29,4 +29,4 @@ Long-wave infrared image dataset of a harbour environment with semantic and inst
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

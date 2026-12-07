@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,779 | C | MIT | 2026-11-29 | False | production | high |
+| 1,785 | C | MIT | 2026-12-01 | False | production | high |
 
 x-io Technologies' C AHRS library (revised Madgwick-style algorithm) with gyro offset correction, acceleration and magnetic disturbance rejection, and Python bindings.
 
@@ -39,4 +39,4 @@ x-io Technologies' C AHRS library (revised Madgwick-style algorithm) with gyro o
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 396 | Python | GPL-3.0 | 2025-10-27 | False | research-prototype | high |
+| 398 | Python | GPL-3.0 | 2025-10-27 | False | research-prototype | high |
 
 Place recognition descriptor using optimal-transport aggregation of DINOv2 features.
 
@@ -40,4 +40,4 @@ Place recognition descriptor using optimal-transport aggregation of DINOv2 featu
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

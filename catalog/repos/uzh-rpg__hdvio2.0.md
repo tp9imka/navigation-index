@@ -29,4 +29,4 @@ Sliding-window VIO that adds a hybrid quadrotor dynamics model (point-mass model
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

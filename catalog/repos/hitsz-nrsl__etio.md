@@ -34,4 +34,4 @@ Edge-based monocular thermal-inertial odometry that tracks thermal edges for vis
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

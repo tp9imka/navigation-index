@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 147 | Python | ? | 2026-08-17 | False | research-prototype | medium |
+| 148 | Python | ? | 2026-08-17 | False | research-prototype | medium |
 
 Code and configs for benchmarking drone detection and tracking across Anti-UAV, Drone-vs-Bird and MAV-VID datasets, including format converters.
 
@@ -35,4 +35,4 @@ Code and configs for benchmarking drone detection and tracking across Anti-UAV, 
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

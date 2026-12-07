@@ -28,4 +28,4 @@ ROS algorithms that translate a sensor's own hardware timestamps into host syste
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -24,4 +24,4 @@ Tool for calibrating IMU intrinsics (misalignment, scale factors and biases of a
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

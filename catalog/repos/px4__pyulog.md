@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 173 | Python | BSD-3-Clause | 2026-11-26 | False | production | high |
+| 173 | Python | BSD-3-Clause | 2026-12-04 | False | production | high |
 
 Python parser and command-line tools for PX4 ULog flight logs (to CSV, info, params, messages).
 
@@ -29,4 +29,4 @@ Python parser and command-line tools for PX4 ULog flight logs (to CSV, info, par
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

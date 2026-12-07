@@ -28,4 +28,4 @@ Training notebook and flight data for Neural-Fly, which learns a wind-invariant 
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

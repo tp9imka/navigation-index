@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 365 | Python | GPL-3.0 | 2021-04-20 | False | archived | medium |
+| 366 | Python | GPL-3.0 | 2021-04-20 | False | archived | medium |
 
 Python code for the Data-Driven MPC paper: a nominal quadrotor model in acados corrected by Gaussian-process regression of the residual dynamics (drag, unmodelled effects), with Gazebo and simplified-sim pipelines.
 
@@ -31,4 +31,4 @@ Python code for the Data-Driven MPC paper: a nominal quadrotor model in acados c
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

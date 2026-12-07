@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 151 | Python | NOASSERTION | 2026-11-27 | False | production | medium |
+| 151 | Python | NOASSERTION | 2026-12-05 | False | production | medium |
 
 Source of the mavlink.io documentation: protocol, microservices (mission, parameters, camera, Open Drone ID) and message reference.
 
@@ -28,4 +28,4 @@ Source of the mavlink.io documentation: protocol, microservices (mission, parame
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

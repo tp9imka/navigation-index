@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 132 | Python | MIT | 2026-06-09 | False | active-research | high |
+| 133 | Python | MIT | 2026-06-09 | False | active-research | high |
 
 Python package for downloading, customizing and iterating the TartanAir-V2 synthetic dataset.
 
@@ -31,4 +31,4 @@ Python package for downloading, customizing and iterating the TartanAir-V2 synth
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

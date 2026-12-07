@@ -33,4 +33,4 @@ Quadrotor MPC built on ACADO code generation, including the Perception-Aware MPC
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

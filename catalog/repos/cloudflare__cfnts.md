@@ -20,7 +20,7 @@ Cloudflare's Rust implementation of Network Time Security (NTS) key exchange and
 
 ## Related
 
-- alternative_to: [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md)
+- alternative_to: [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md)
 
 ## Referenced by
 
@@ -29,4 +29,4 @@ Cloudflare's Rust implementation of Network Time Security (NTS) key exchange and
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -35,4 +35,4 @@ Relocalization in a prebuilt map using FAST-LIO odometry plus global scan-to-map
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

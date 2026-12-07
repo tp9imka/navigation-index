@@ -36,4 +36,4 @@ Python and Java bindings for the OpenSky Network REST API for live and recent ai
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

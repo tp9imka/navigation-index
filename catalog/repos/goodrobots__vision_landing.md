@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 236 | C++ | GPL-3.0 | 2023-04-11 | False | archived | medium |
+| 237 | C++ | GPL-3.0 | 2023-04-11 | False | archived | medium |
 
 Precision landing using visual fiducial targets, sending LANDING_TARGET messages to ArduPilot.
 
@@ -29,4 +29,4 @@ Precision landing using visual fiducial targets, sending LANDING_TARGET messages
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 23 | Python | MIT | 2026-08-29 | False | active-research | medium |
+| 24 | Python | MIT | 2026-08-29 | False | active-research | medium |
 
 Python toolkit for classic celestial navigation sight reduction, usable offline on a phone.
 
@@ -30,4 +30,4 @@ Python toolkit for classic celestial navigation sight reduction, usable offline 
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

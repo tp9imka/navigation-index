@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,405 | C++ | ? | 2026-11-25 | False | production | high |
+| 2,407 | C++ | ? | 2026-12-04 | False | production | high |
 
 Probabilistic 3D occupancy mapping on an octree, with explicit free, occupied and unknown cells and log-odds updates from ray casting. The repo also ships the octovis viewer and dynamicEDT3D, an incremental Euclidean distance map built on top of an octree.
 
@@ -36,4 +36,4 @@ Probabilistic 3D occupancy mapping on an octree, with explicit free, occupied an
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

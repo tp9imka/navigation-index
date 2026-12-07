@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 157 | C | BSD-3-Clause | 2026-08-27 | False | active-research | medium |
+| 158 | C | BSD-3-Clause | 2026-08-27 | False | active-research | medium |
 
 Lean research autopilot (BYU) that keeps only attitude estimation and low-level control on the flight board and pushes everything else to a ROS companion.
 
@@ -29,4 +29,4 @@ Lean research autopilot (BYU) that keeps only attitude estimation and low-level 
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

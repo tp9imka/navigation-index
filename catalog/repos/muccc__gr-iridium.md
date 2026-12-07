@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 497 | C++ | ? | 2026-11-26 | False | production | low |
+| 499 | C++ | ? | 2026-12-03 | False | production | low |
 
 GNU Radio blocks and apps that detect and demodulate Iridium bursts from SDR recordings.
 
@@ -28,4 +28,4 @@ GNU Radio blocks and apps that detect and demodulate Iridium bursts from SDR rec
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

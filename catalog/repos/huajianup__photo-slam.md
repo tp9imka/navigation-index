@@ -29,4 +29,4 @@ Couples ORB-SLAM3-style geometric tracking with a photorealistic Gaussian map fo
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

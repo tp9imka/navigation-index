@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 30 | Python | MIT | 2026-03-25 | False | active-research | high |
+| 31 | Python | MIT | 2026-03-25 | False | active-research | high |
 
 Pipeline that flags radio-frequency interference in Sentinel-1 C-band SAR scenes using temporal z-scores and DEM slope masking, run over Iran, the Persian Gulf and Jammertest 2025.
 
@@ -30,4 +30,4 @@ Pipeline that flags radio-frequency interference in Sentinel-1 C-band SAR scenes
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

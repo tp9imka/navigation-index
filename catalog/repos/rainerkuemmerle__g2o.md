@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 3,483 | C++ | ? | 2026-11-23 | False | production | medium |
+| 3,484 | C++ | ? | 2026-11-23 | False | production | medium |
 
 General framework for graph optimization, widely used for pose-graph SLAM back ends.
 
@@ -30,4 +30,4 @@ General framework for graph optimization, widely used for pose-graph SLAM back e
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

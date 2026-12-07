@@ -17,7 +17,7 @@ Specifies NTS: a TLS-based key exchange followed by authenticated NTP packets, p
 
 ## Related
 
-- has_code: [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md)
+- has_code: [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md)
 - has_code: [chrony](../../catalog/repos/gitlab.com__chrony__chrony.md)
 - has_code: [cfnts](../../catalog/repos/cloudflare__cfnts.md)
 

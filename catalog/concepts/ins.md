@@ -49,8 +49,8 @@ Strapdown mechanization, IMU error models, calibration, dead reckoning.
 - [AI-IMU Dead-Reckoning](../../catalog/repos/mbrossar__ai-imu-dr.md) - fit: high - Car dead reckoning from IMU only, using an invariant EKF whose noise covariances are adapted by a neural network, evaluated on KITTI.
 - [imu_gps_localization](../../catalog/repos/ydsf16__imu_gps_localization.md) - fit: high - Error-state Kalman filter fusing IMU and GPS for localization, small and readable.
 - [AHRS (Python)](../../catalog/repos/mayitzin__ahrs.md) - fit: high - Python collection of attitude estimation algorithms (Madgwick, Mahony, complementary, EKF, QUEST, TRIAD and more) plus utilities such as the World Magnetic Model and WGS84.
-- [allan_variance_ros](../../catalog/repos/ori-drs__allan_variance_ros.md) - fit: high - ROS tool (Oxford DRS) that computes Allan deviation plots from an IMU bag and outputs noise parameters in a Kalibr-compatible format.
 - [RKO-LIO](../../catalog/repos/prbonn__rko_lio.md) - fit: high - LiDAR-inertial odometry aiming to work without sensor-specific modelling or heavy tuning.
+- [allan_variance_ros](../../catalog/repos/ori-drs__allan_variance_ros.md) - fit: high - ROS tool (Oxford DRS) that computes Allan deviation plots from an IMU bag and outputs noise parameters in a Kalibr-compatible format.
 - [OB_GINS](../../catalog/repos/i2nav-whu__ob_gins.md) - fit: high - Optimization-based GNSS/INS integration from Wuhan University i2Nav, using IMU preintegration in a sliding-window factor graph solved with Ceres.
 - [RotorPy](../../catalog/repos/spencerfolk__rotorpy.md) - fit: high - Python multirotor simulator with aerodynamic effects (drag, wind) for education and research.
 - [navlie](../../catalog/repos/decargroup__navlie.md) - fit: high - Python state estimation package on Lie groups (McGill DECAR): EKF, iterated EKF, sigma-point filters, batch estimation, and IMU kinematics models.

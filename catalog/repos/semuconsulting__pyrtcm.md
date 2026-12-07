@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 116 | Python | BSD-3-Clause | 2026-11-06 | False | production | high |
+| 116 | Python | BSD-3-Clause | 2026-12-04 | False | production | high |
 
 Python parser for RTCM 3 messages (MSM observations, station info, ephemerides, SSR).
 
@@ -38,4 +38,4 @@ Python parser for RTCM 3 messages (MSM observations, station info, ephemerides, 
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

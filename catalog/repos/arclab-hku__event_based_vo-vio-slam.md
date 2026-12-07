@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 326 | C++ | MIT | 2025-10-29 | False | active-research | low |
+| 327 | C++ | MIT | 2025-10-29 | False | active-research | low |
 
 Dataset and index of event-based VO, VIO and SLAM work from HKU ArcLab, including stereo event sequences.
 
@@ -28,4 +28,4 @@ Dataset and index of event-based VO, VIO and SLAM work from HKU ArcLab, includin
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

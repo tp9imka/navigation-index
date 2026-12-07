@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 288 | Python | BSD-3-Clause | 2025-06-12 | False | research-prototype | high |
+| 289 | Python | BSD-3-Clause | 2025-06-12 | False | research-prototype | high |
 
 Python pipeline that localizes a drone by matching its downward camera frames against georeferenced satellite map tiles with SuperGlue, then converts the best match into GPS coordinates. Companion code to the 'Vision-based GNSS-Free Localization for UAVs in the Wild' paper.
 
@@ -54,4 +54,4 @@ Python pipeline that localizes a drone by matching its downward camera frames ag
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

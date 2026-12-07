@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 21 | Python | MIT | 2024-02-17 | False | research-prototype | low |
+| 22 | Python | MIT | 2024-02-17 | False | research-prototype | low |
 
 Fast radar place recognition using VLAD-style aggregation over radar polar scans.
 
@@ -34,4 +34,4 @@ Fast radar place recognition using VLAD-style aggregation over radar polar scans
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -42,4 +42,4 @@ Example ROS 2 nodes and helpers (frame transforms) for interfacing with PX4 over
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

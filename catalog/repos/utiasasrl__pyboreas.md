@@ -32,4 +32,4 @@ Devkit for the Boreas multi-season driving dataset with radar, lidar, camera and
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

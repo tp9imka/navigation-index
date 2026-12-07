@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 45 | Python | Apache-2.0 | 2026-07-03 | False | active-research | low |
+| 46 | Python | Apache-2.0 | 2026-07-03 | False | active-research | low |
 
 Geoscience Australia Python module of utilities for reading and comparing GNSS products (SP3, CLK, SINEX, Ginan outputs) and computing differences/statistics.
 
@@ -28,4 +28,4 @@ Geoscience Australia Python module of utilities for reading and comparing GNSS p
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

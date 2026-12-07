@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 82 | C++ | MIT | 2024-11-29 | False | research-prototype | low |
+| 83 | C++ | MIT | 2024-11-29 | False | research-prototype | low |
 
 Real-time visual localization framework for planetary UAVs that jointly uses relative and absolute pose estimation against orbital maps.
 
@@ -24,4 +24,4 @@ Real-time visual localization framework for planetary UAVs that jointly uses rel
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

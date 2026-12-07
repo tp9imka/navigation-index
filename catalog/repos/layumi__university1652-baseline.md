@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 705 | Python | MIT | 2026-11-23 | False | active-research | medium |
+| 707 | Python | MIT | 2026-11-23 | False | active-research | medium |
 
 Dataset and baseline code for drone-based geo-localization across drone, satellite and ground views of university buildings worldwide.
 
@@ -47,4 +47,4 @@ Dataset and baseline code for drone-based geo-localization across drone, satelli
 
 _Indexed by lane(s): alt-nav, sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

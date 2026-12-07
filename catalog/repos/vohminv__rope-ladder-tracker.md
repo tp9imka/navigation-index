@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 11 | Python | ? | 2025-08-14 | False | research-prototype | medium |
+| ? | Python | ? | ? | ? | research-prototype | medium |
 
 Python/OpenCV return-to-home for a quadcopter with a downward camera and no GPS. Instead of integrating optical flow, it stores keyframes ('rungs') on the way out and, on the way back, matches the nearest rung and truncates history, sending the residual offset to the controller. README and the companion Habr article are in Russian.
 
@@ -32,4 +32,4 @@ Python/OpenCV return-to-home for a quadcopter with a downward camera and no GPS.
 
 _Indexed by lane(s): ua-ru-sources_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

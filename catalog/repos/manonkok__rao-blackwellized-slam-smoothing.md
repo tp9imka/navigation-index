@@ -20,4 +20,4 @@ MATLAB code for Rao-Blackwellized particle smoothing for SLAM, including magneti
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

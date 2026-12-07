@@ -32,4 +32,4 @@ Scripts (packaged as an agent skill) that repair Garmin/Strava .fit activities c
 
 _Indexed by lane(s): ua-ru-sources_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

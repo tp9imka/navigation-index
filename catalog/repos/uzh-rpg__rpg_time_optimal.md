@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 131 | Python | GPL-3.0 | 2021-09-17 | False | archived | low |
+| 132 | Python | GPL-3.0 | 2021-09-17 | False | archived | low |
 
 Code for computing time-optimal quadrotor trajectories through waypoints, from the UZH group that placed second in AlphaPilot and built Swift.
 
@@ -30,4 +30,4 @@ Code for computing time-optimal quadrotor trajectories through waypoints, from t
 
 _Indexed by lane(s): defense-context_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

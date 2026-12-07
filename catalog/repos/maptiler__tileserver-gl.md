@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,926 | JavaScript | NOASSERTION | 2026-11-22 | False | production | high |
+| 2,930 | JavaScript | NOASSERTION | 2026-12-05 | False | production | high |
 
 Vector and raster tile server that serves MBTiles/PMTiles with GL styles and renders raster tiles server-side with MapLibre Native.
 
@@ -38,4 +38,4 @@ Vector and raster tile server that serves MBTiles/PMTiles with GL styles and ren
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

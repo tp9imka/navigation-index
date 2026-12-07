@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 843 | Java | Apache-2.0 | 2026-10-19 | False | production | high |
+| 850 | Java | Apache-2.0 | 2026-12-04 | False | production | high |
 
 Google's Android raw GNSS measurement tooling: the GnssLogger app source, MATLAB analysis tools for pseudorange processing (including a RINEX nav reader), and NMEA utilities.
 
@@ -51,4 +51,4 @@ Google's Android raw GNSS measurement tooling: the GnssLogger app source, MATLAB
 
 _Indexed by lane(s): gnss, sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

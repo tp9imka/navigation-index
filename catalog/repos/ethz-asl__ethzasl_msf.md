@@ -31,4 +31,4 @@ Modular EKF framework from ETH ASL for fusing IMU propagation with pose, positio
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

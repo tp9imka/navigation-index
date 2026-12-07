@@ -30,4 +30,4 @@ Gazebo Classic MAV simulator from ETH ASL with multirotor models, IMU and odomet
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

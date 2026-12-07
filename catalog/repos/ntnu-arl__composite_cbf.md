@@ -33,4 +33,4 @@ ROS implementation of the composite CBF safety filter that combines many range p
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 178 | Go | Apache-2.0 | 2026-04-28 | False | active-research | medium |
+| 180 | Go | Apache-2.0 | 2026-04-28 | False | active-research | medium |
 
 Go implementation of Roughtime, a protocol that returns signed coarse timestamps so a client can prove a server lied and can combine several servers.
 
@@ -31,4 +31,4 @@ Go implementation of Roughtime, a protocol that returns signed coarse timestamps
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

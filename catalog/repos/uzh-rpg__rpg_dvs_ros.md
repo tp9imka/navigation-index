@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 333 | C++ | MIT | 2025-03-11 | False | production | medium |
+| 334 | C++ | MIT | 2025-03-11 | False | production | medium |
 
 ROS drivers and tools for DVS/DAVIS event cameras, including calibration and rendering.
 
@@ -28,4 +28,4 @@ ROS drivers and tools for DVS/DAVIS event cameras, including calibration and ren
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

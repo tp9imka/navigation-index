@@ -32,4 +32,4 @@ Community benchmark of KISS-ICP, DLIO, FAST-LIO2 and GLIM on Livox Mid-360 data 
 
 _Indexed by lane(s): close-area-localization_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

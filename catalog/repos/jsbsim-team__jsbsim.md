@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,374 | C++ | LGPL-2.1 | 2026-11-29 | False | production | medium |
+| 2,382 | C++ | LGPL-2.1 | 2026-12-01 | False | production | medium |
 
 Open-source flight dynamics model library for fixed-wing and other aircraft, used by FlightGear and as an ArduPilot SITL backend.
 
@@ -30,4 +30,4 @@ Open-source flight dynamics model library for fixed-wing and other aircraft, use
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -31,4 +31,4 @@ C firmware for a microcontroller-based simulator of the A-053 aircraft radio alt
 
 _Indexed by lane(s): ua-ru-round2_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

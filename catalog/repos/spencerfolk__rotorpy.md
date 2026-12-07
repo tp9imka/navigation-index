@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 333 | Python | MIT | 2026-09-07 | False | active-research | high |
+| 336 | Python | MIT | 2026-09-07 | False | active-research | high |
 
 Python multirotor simulator with aerodynamic effects (drag, wind) for education and research.
 
@@ -42,4 +42,4 @@ Python multirotor simulator with aerodynamic effects (drag, wind) for education 
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

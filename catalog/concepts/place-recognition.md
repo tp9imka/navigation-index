@@ -58,9 +58,9 @@ Global descriptors, image retrieval, LiDAR place recognition.
 - [ReFeree](../../catalog/repos/sparolab__referee.md) - fit: medium - Lightweight radar global descriptor for radar place recognition (RA-L 2024).
 - [VPAIR](../../catalog/repos/aervisloc__vpair.md) - fit: medium - Repo for VPAIR, an aerial visual place recognition dataset matching low-altitude flight imagery to reference orthophotos.
 - [U2S-CVGL (scale-aware UAV-to-satellite)](../../catalog/repos/uav-avl__u2s-cvgl.md) - fit: medium - Scale-aware cross-view geo-localization method for matching UAV views to satellite imagery when the altitude-driven scale difference is unknown.
-- [rope-ladder-tracker](../../catalog/repos/vohminv__rope-ladder-tracker.md) - fit: medium - Python/OpenCV return-to-home for a quadcopter with a downward camera and no GPS.
 - [Visual Locator](../../catalog/repos/rtwotwo__visual-locator.md) - fit: medium - Absolute drone positioning by image retrieval (SelaVPR-style ViT features) over cropped satellite tiles followed by registration with SIFT+RANSAC or SuperPoint+SuperGlue.
 - [predict2improve](../../catalog/repos/qvpr__predict2improve.md) - fit: medium - Code for Carson, Ford and Milford's RA-L 2022 paper on predicting per-frame visual localization integrity.
+- [rope-ladder-tracker](../../catalog/repos/vohminv__rope-ladder-tracker.md) - fit: medium - Python/OpenCV return-to-home for a quadcopter with a downward camera and no GPS.
 - [maplab](../../catalog/repos/ethz-asl__maplab.md) - fit: low - Modular multi-session, multi-modal mapping framework with map merging, optimization and localization against saved maps.
 - [LPN (Local Pattern Network)](../../catalog/repos/wtyhub__lpn.md) - fit: low - PyTorch implementation of a cross-view geo-localization method that pools features in rings around the image center to capture contextual local patterns.
 - [ALTO](../../catalog/repos/metaslam__alto.md) - fit: low - Placeholder repo for ALTO, an aerial-view, large-scale, terrain-oriented dataset for UAV place recognition and localization.

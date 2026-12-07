@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 5 | Rust | NOASSERTION | 2026-11-29 | False | research-prototype | medium |
+| 5 | Rust | NOASSERTION | 2026-12-01 | False | research-prototype | medium |
 
 Rust library with a Python API (pip install geoveil-cn0) that scores GNSS signal quality from RINEX observation files via C/N0 and flags jamming, spoofing and interference across six constellations.
 
@@ -20,4 +20,4 @@ Rust library with a Python API (pip install geoveil-cn0) that scores GNSS signal
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

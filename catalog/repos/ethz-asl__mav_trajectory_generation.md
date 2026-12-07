@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 674 | C++ | Apache-2.0 | 2023-05-20 | False | archived | medium |
+| 675 | C++ | Apache-2.0 | 2023-05-20 | False | archived | medium |
 
 C++ library for polynomial (minimum-snap style) trajectory generation for multirotors, with linear and nonlinear optimisation of segment times and derivative constraints. Ships ROS 1 wrappers, examples and a MATLAB folder.
 
@@ -35,4 +35,4 @@ C++ library for polynomial (minimum-snap style) trajectory generation for multir
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

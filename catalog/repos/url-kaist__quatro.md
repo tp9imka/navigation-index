@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 409 | C++ | GPL-3.0 | 2026-05-10 | False | active-research | low |
+| 410 | C++ | GPL-3.0 | 2026-05-10 | False | active-research | low |
 
 Fast, robust global registration for terrestrial robots that assumes near-planar motion to cut degrees of freedom.
 
@@ -28,4 +28,4 @@ Fast, robust global registration for terrestrial robots that assumes near-planar
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -25,4 +25,4 @@ Open-source GNSS monitoring network and software that collects navigation data f
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

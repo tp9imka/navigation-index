@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 243 | C++ | BSD-3-Clause | 2018-09-10 | False | archived | low |
+| 244 | C++ | BSD-3-Clause | 2018-09-10 | False | archived | low |
 
 ROS wrapper and visualisation for the DecompUtil convex decomposition.
 
@@ -24,4 +24,4 @@ ROS wrapper and visualisation for the DecompUtil convex decomposition.
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

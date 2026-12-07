@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,334 | C++ | GPL-3.0 | 2026-11-28 | False | production | high |
+| 2,337 | C++ | GPL-3.0 | 2026-12-07 | False | production | high |
 
 Full software-defined GNSS receiver built on GNU Radio: acquisition, tracking, navigation message decoding and PVT for GPS, Galileo, GLONASS and BeiDou signals from SDR front-ends or IQ files, including Galileo OSNMA support.
 
@@ -66,4 +66,4 @@ Full software-defined GNSS receiver built on GNU Radio: acquisition, tracking, n
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

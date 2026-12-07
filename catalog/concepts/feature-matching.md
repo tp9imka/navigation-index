@@ -54,9 +54,9 @@ Keypoints/descriptors and learned matchers (SIFT, SuperPoint, LightGlue, LoFTR).
 - [vision_landing](../../catalog/repos/goodrobots__vision_landing.md) - fit: medium - Precision landing using visual fiducial targets, sending LANDING_TARGET messages to ArduPilot.
 - [Aerial Template Matching](../../catalog/repos/m-hamza-mughal__aerial-template-matching.md) - fit: medium - Code for the paper 'Assisting UAV Localization via Deep Contextual Image Matching': locates an aerial template inside a larger georeferenced map with a SIFT pipeline and a deep variant built on Neighbourhood Consensus Ne
 - [STHN](../../catalog/repos/arplaboratory__sthn.md) - fit: medium - Deep homography estimation for aligning UAV thermal images to satellite maps (RA-L 2024), refining coarse geo-localization into precise alignment.
-- [rope-ladder-tracker](../../catalog/repos/vohminv__rope-ladder-tracker.md) - fit: medium - Python/OpenCV return-to-home for a quadcopter with a downward camera and no GPS.
 - [UAVision](../../catalog/repos/arborisers__uavision.md) - fit: medium - Map-matching-based visual localization software for UAVs in GNSS-denied settings, shipped with a GUI front end and demo.
 - [Visual Locator](../../catalog/repos/rtwotwo__visual-locator.md) - fit: medium - Absolute drone positioning by image retrieval (SelaVPR-style ViT features) over cropped satellite tiles followed by registration with SIFT+RANSAC or SuperPoint+SuperGlue.
+- [rope-ladder-tracker](../../catalog/repos/vohminv__rope-ladder-tracker.md) - fit: medium - Python/OpenCV return-to-home for a quadcopter with a downward camera and no GPS.
 - [VGGT](../../catalog/repos/facebookresearch__vggt.md) - fit: low - Visual Geometry Grounded Transformer: a feed-forward network predicting camera poses, depth and point maps from one or many images (CVPR 2025 best paper).
 - [Glue Factory](../../catalog/repos/cvg__glue-factory.md) - fit: low - Training library for local feature detection and matching (trains LightGlue and others).
 - [Quatro](../../catalog/repos/url-kaist__quatro.md) - fit: low - Fast, robust global registration for terrestrial robots that assumes near-planar motion to cut degrees of freedom.

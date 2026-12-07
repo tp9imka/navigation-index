@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4,784 | C++ | Apache-2.0 | 2026-11-29 | False | production | medium |
+| 4,795 | C++ | Apache-2.0 | 2026-12-05 | False | production | medium |
 
 General-purpose open-source robot simulator with many robot models and sensors including GPS, compass, IMU, lidar and radar.
 
@@ -24,4 +24,4 @@ General-purpose open-source robot simulator with many robot models and sensors i
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 31 | Python | MIT | 2026-11-02 | False | production | medium |
+| 32 | Python | MIT | 2026-11-02 | False | production | medium |
 
 Encode and decode TAK protobuf (TAK Protocol v1) packets, including mesh and stream formats. A GitHub fork of dB-SPL/takprotobuf, now maintained by Sensors & Signals and published on PyPI as takproto.
 
@@ -36,4 +36,4 @@ Encode and decode TAK protobuf (TAK Protocol v1) packets, including mesh and str
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

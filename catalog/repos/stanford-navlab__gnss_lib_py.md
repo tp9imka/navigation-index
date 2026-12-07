@@ -51,4 +51,4 @@ Modular Python library from Stanford NavLab for parsing, analyzing and visualizi
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

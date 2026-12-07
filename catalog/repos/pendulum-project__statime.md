@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 332 | Rust | NOASSERTION | 2026-11-26 | False | active-research | medium |
+| 336 | Rust | NOASSERTION | 2026-12-04 | False | active-research | medium |
 
 A PTP (IEEE 1588-2019) implementation in Rust: a platform-agnostic library with a Linux daemon and an STM32 example for embedded targets.
 
@@ -21,15 +21,15 @@ A PTP (IEEE 1588-2019) implementation in Rust: a platform-agnostic library with 
 ## Related
 
 - alternative_to: [linuxptp](../../catalog/repos/nwtime__linuxptp.md)
-- same_org: [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md)
+- same_org: [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md)
 
 ## Referenced by
 
 - [Timing resilience: the T in PNT](../../docs/timing-resilience.md) (mentions)
 - [linuxptp](../../catalog/repos/nwtime__linuxptp.md) (alternative_to)
-- [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md) (same_org)
+- [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md) (same_org)
 - [IEEE 1588-2019: IEEE Standard for a Precision Clock Synchronization Protocol for Networked Measurement and Control Systems](../../catalog/resources/ieee-1588-2019.md) (has_code)
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

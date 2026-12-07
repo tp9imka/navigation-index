@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 3,810 | Jupyter Notebook | NOASSERTION | 2026-11-29 | False | production | high |
+| 3,820 | Jupyter Notebook | NOASSERTION | 2026-12-02 | False | production | high |
 
 Georgia Tech factor-graph library for smoothing and mapping, with incremental solvers (iSAM2) and a full IMU preintegration factor set. Ships Python bindings and navigation examples combining IMU with GPS-style measurements.
 
@@ -69,4 +69,4 @@ Georgia Tech factor-graph library for smoothing and mapping, with incremental so
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

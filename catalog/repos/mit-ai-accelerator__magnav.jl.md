@@ -68,4 +68,4 @@ Julia package from the DAF-MIT AI Accelerator for airborne magnetic anomaly navi
 
 _Indexed by lane(s): alt-nav, defense-context, sim-data_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

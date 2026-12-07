@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 17 | Rust | Apache-2.0 | 2026-11-27 | False | active-research | low |
+| 17 | Rust | Apache-2.0 | 2026-12-03 | False | active-research | low |
 
 Server side for a pool of NTS time servers: a key-exchange front end that hands clients to member servers while keeping authentication end to end.
 
@@ -20,12 +20,12 @@ Server side for a pool of NTS time servers: a key-exchange front end that hands 
 
 ## Related
 
-- same_org: [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md)
+- same_org: [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md)
 
 ## Referenced by
 
-- [ntpd-rs](../../catalog/repos/pendulum-project__ntpd-rs.md) (same_org)
+- [ntpd-rs](../../catalog/repos/trifectatechfoundation__statime.md) (same_org)
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

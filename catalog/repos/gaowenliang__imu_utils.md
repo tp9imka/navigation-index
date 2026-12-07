@@ -28,4 +28,4 @@ ROS package for analysing IMU performance with Allan variance to estimate noise 
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1 |  | CC-BY-4.0 | 2026-10-02 | False | active-research | high |
+| 3 |  | CC-BY-4.0 | 2026-10-02 | False | active-research | high |
 
 Labelled real-world radar tracks of small UAVs, birds, humans and vehicles from an Echodyne EchoGuard radar over several Canadian field trials.
 
@@ -34,4 +34,4 @@ Labelled real-world radar tracks of small UAVs, birds, humans and vehicles from 
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

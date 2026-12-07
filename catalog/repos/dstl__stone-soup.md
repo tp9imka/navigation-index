@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 690 | Python | MIT | 2026-11-27 | False | production | high |
+| 691 | Python | MIT | 2026-12-04 | False | production | high |
 
 Open-source Python framework from UK Dstl and partners for developing, running and evaluating tracking and state estimation algorithms: Kalman variants, particle filters, JPDA, MHT, GM-PHD, track management and metrics.
 
@@ -54,4 +54,4 @@ Open-source Python framework from UK Dstl and partners for developing, running a
 
 _Indexed by lane(s): defense-context, domains-swarm_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

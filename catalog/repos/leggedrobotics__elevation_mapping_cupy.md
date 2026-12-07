@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,184 | Python | MIT | 2026-11-27 | False | active-research | high |
+| 1,195 | Python | MIT | 2026-11-27 | False | active-research | high |
 
 GPU-accelerated elevation and traversability mapping from ETH Zurich, supporting semantic layers and learned traversability, used on ANYmal robots.
 
@@ -40,4 +40,4 @@ GPU-accelerated elevation and traversability mapping from ETH Zurich, supporting
 
 _Indexed by lane(s): domains-swarm, planning-gis-c2_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

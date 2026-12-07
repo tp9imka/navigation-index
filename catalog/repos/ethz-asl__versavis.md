@@ -28,4 +28,4 @@ Open hardware and firmware board that hardware-triggers multiple cameras and an 
 
 _Indexed by lane(s): flight-embedded_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._

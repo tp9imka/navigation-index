@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 465 | C++ | ? | 2023-12-01 | False | research-prototype | medium |
+| 466 | C++ | ? | 2023-12-01 | False | research-prototype | medium |
 
 Centralized collaborative visual-inertial SLAM where agents run VIO and a server merges maps; COVINS-G is VIO-front-end agnostic.
 
@@ -29,4 +29,4 @@ Centralized collaborative visual-inertial SLAM where agents run VIO and a server
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-11-30._
+_GitHub metadata fetched 2026-12-07._
