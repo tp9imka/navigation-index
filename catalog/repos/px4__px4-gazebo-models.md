@@ -30,4 +30,4 @@ Model and world repository for the new Gazebo, used by PX4 SITL targets such as 
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

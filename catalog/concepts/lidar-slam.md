@@ -54,8 +54,8 @@ LiDAR(-inertial) odometry, scan matching, LiDAR mapping.
 - [Swarm-SLAM](../../catalog/repos/mistlab__swarm-slam.md) - fit: medium - Sparse, decentralized collaborative SLAM for multi-robot systems on ROS 2, supporting lidar, stereo and RGB-D with inter-robot loop closures under limited communication.
 - [MARSIM](../../catalog/repos/hku-mars__marsim.md) - fit: medium - Lightweight point-realistic lidar simulator for UAVs from HKU MaRS, supporting rotating and solid-state lidar patterns.
 - [Kimera-RPGO](../../catalog/repos/mit-spark__kimera-rpgo.md) - fit: medium - Robust pose-graph optimization that rejects bad loop closures via pairwise consistency maximization on top of GTSAM.
-- [MapClosures](../../catalog/repos/prbonn__mapclosures.md) - fit: medium - Loop-closure detection using bird's-eye-view density images of local LiDAR maps.
 - [OKVIS2-X](../../catalog/repos/ethz-mrl__okvis2-x.md) - fit: medium - Extension of OKVIS2 that can additionally use dense depth or LiDAR and fuse GNSS.
+- [MapClosures](../../catalog/repos/prbonn__mapclosures.md) - fit: medium - Loop-closure detection using bird's-eye-view density images of local LiDAR maps.
 - [LAMP (NeBula multi-robot SLAM)](../../catalog/repos/nebula-autonomy__lamp.md) - fit: medium - Team CoSTAR's large-scale multi-robot lidar SLAM back end with robust loop closure, from the NASA JPL-led SubT entry.
 - [DARPA SubT Virtual Challenge](../../catalog/repos/osrf__subt.md) - fit: medium - Gazebo worlds, robot models, ROS interfaces and scoring tools from the virtual track of the DARPA Subterranean Challenge.
 - [DCL-SLAM](../../catalog/repos/zhongshp__dcl-slam.md) - fit: medium - Distributed collaborative lidar SLAM for robotic swarms with lightweight LiDAR-Iris descriptors for inter-robot place recognition and minimal data exchange.

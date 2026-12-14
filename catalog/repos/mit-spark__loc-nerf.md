@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 281 | Python | MIT | 2022-10-28 | False | archived | low |
+| 282 | Python | MIT | 2022-10-28 | False | archived | low |
 
 Monte Carlo localization of a camera against a neural radiance field map.
 
@@ -24,4 +24,4 @@ Monte Carlo localization of a camera against a neural radiance field map.
 
 _Indexed by lane(s): innovation-pa-wider_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

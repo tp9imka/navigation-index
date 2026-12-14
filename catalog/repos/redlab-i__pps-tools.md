@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 63 | C | GPL-2.0 | 2024-03-14 | False | production | medium |
+| 64 | C | GPL-2.0 | 2024-03-14 | False | production | medium |
 
 User-space tools and headers for the Linux PPS API (ppstest, ppsctl, ppswatch).
 
@@ -29,4 +29,4 @@ User-space tools and headers for the Linux PPS API (ppstest, ppsctl, ppswatch).
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

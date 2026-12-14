@@ -29,4 +29,4 @@ LiDAR global place descriptor for loop detection and relocalization (backup of t
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

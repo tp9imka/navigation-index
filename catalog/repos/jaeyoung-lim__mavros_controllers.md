@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 509 | C++ | BSD-3-Clause | 2022-09-03 | False | research-prototype | medium |
+| 512 | C++ | BSD-3-Clause | 2022-09-03 | False | research-prototype | medium |
 
 Geometric trajectory-tracking controllers for PX4 multirotors over MAVROS, sending body-rate and thrust setpoints in offboard mode, with trajectory publisher nodes.
 
@@ -30,4 +30,4 @@ Geometric trajectory-tracking controllers for PX4 multirotors over MAVROS, sendi
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

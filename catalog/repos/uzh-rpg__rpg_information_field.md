@@ -34,4 +34,4 @@ Implements the Fisher Information Field, a voxel map that stores how well a came
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

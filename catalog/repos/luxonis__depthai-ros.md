@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 365 | C++ | MIT | 2026-12-04 | False | production | medium |
+| 365 | C++ | MIT | 2026-12-09 | False | production | medium |
 
 ROS 1/2 driver for Luxonis OAK cameras publishing depth, detections and IMU.
 
@@ -28,4 +28,4 @@ ROS 1/2 driver for Luxonis OAK cameras publishing depth, detections and IMU.
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

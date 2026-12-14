@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 573 | Kotlin | NOASSERTION | 2026-12-02 | False | production | low |
+| 574 | Kotlin | NOASSERTION | 2026-12-02 | False | production | low |
 
 Sample app and docs entry for DJI MSDK V5, the Android SDK for current DJI consumer and enterprise aircraft, including the virtual stick API.
 
@@ -24,4 +24,4 @@ Sample app and docs entry for DJI MSDK V5, the Android SDK for current DJI consu
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

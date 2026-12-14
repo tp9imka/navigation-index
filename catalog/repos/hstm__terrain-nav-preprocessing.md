@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4 | Python | MIT | 2025-12-17 | False | research-prototype | medium |
+| 5 | Python | MIT | 2025-12-17 | False | research-prototype | medium |
 
 Preprocessing tools for terrain-referenced navigation, generating DEM tiles with controlled noise for training and evaluation.
 
@@ -28,4 +28,4 @@ Preprocessing tools for terrain-referenced navigation, generating DEM tiles with
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1 | Python | Apache-2.0 | 2026-09-23 | False | active-research | medium |
+| 2 | Python | Apache-2.0 | 2026-09-23 | False | active-research | medium |
 
 Python tool that scores an odometry estimate together with its reported covariance (NEES, scale gap, coverage, proper scoring rules), plus a pairwise test that flags overconfidence between two filters without ground truth.
 
@@ -32,4 +32,4 @@ Python tool that scores an odometry estimate together with its reported covarian
 
 _Indexed by lane(s): close-area-localization_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

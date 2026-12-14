@@ -28,4 +28,4 @@ Keyframe-based visual-inertial SLAM with loop closure and a realtime scalable fa
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

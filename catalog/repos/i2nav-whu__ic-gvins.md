@@ -32,4 +32,4 @@ INS-centric GNSS-visual-inertial navigation system from i2Nav, where the precise
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

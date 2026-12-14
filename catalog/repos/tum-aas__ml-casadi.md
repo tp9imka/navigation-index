@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 254 | Python | MIT | 2023-11-01 | False | research-prototype | medium |
+| 255 | Python | MIT | 2023-11-01 | False | research-prototype | medium |
 
 Bridges PyTorch models into CasADi and acados so a neural network can be part of the MPC prediction model, using local approximations for real-time use.
 
@@ -32,4 +32,4 @@ Bridges PyTorch models into CasADi and acados so a neural network can be part of
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 60 | Python | ? | 2024-06-15 | False | research-prototype | medium |
+| 59 | Python | ? | 2024-06-15 | False | research-prototype | medium |
 
 Gymnasium-based PyTorch simulator for benchmarking off-road navigation planners under uncertain, probabilistic traversability, with synthetic terrain generation.
 
@@ -28,4 +28,4 @@ Gymnasium-based PyTorch simulator for benchmarking off-road navigation planners 
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 35 | Python | GPL-3.0 | 2026-03-08 | False | production | low |
+| 36 | Python | GPL-3.0 | 2026-03-08 | False | production | low |
 
 Command-line utilities to read and write the configuration of Leo Bodnar GPSDO devices over USB HID.
 
@@ -20,4 +20,4 @@ Command-line utilities to read and write the configuration of Leo Bodnar GPSDO d
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

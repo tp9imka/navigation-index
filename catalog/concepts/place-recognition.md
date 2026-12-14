@@ -40,8 +40,8 @@ Global descriptors, image retrieval, LiDAR place recognition.
 - [MapClosures](../../catalog/repos/prbonn__mapclosures.md) - fit: medium - Loop-closure detection using bird's-eye-view density images of local LiDAR maps.
 - [CosPlace](../../catalog/repos/gmberton__cosplace.md) - fit: medium - CVPR 2022 large-scale visual geo-localization treating place recognition as classification over geographic cells.
 - [LAMP (NeBula multi-robot SLAM)](../../catalog/repos/nebula-autonomy__lamp.md) - fit: medium - Team CoSTAR's large-scale multi-robot lidar SLAM back end with robust loop closure, from the NASA JPL-led SubT entry.
-- [MixVPR](../../catalog/repos/amaralibey__mixvpr.md) - fit: medium - WACV 2023 place recognition descriptor built by MLP feature mixing; lightweight and fast.
 - [MegaLoc](../../catalog/repos/gmberton__megaloc.md) - fit: medium - General image-retrieval model for localization tasks, trained across many VPR datasets.
+- [MixVPR](../../catalog/repos/amaralibey__mixvpr.md) - fit: medium - WACV 2023 place recognition descriptor built by MLP feature mixing; lightweight and fast.
 - [DCL-SLAM](../../catalog/repos/zhongshp__dcl-slam.md) - fit: medium - Distributed collaborative lidar SLAM for robotic swarms with lightweight LiDAR-Iris descriptors for inter-robot place recognition and minimal data exchange.
 - [SelaVPR](../../catalog/repos/lu-feng__selavpr.md) - fit: medium - ICLR 2024 method adapting pretrained foundation models for place recognition with lightweight adapters, producing both global and local features.
 - [Deep Visual Geo-localization Benchmark](../../catalog/repos/gmberton__deep-visual-geo-localization-benchmark.md) - fit: medium - Official code for the CVPR 2022 benchmark: a configurable training and evaluation framework for visual geo-localization where backbone, aggregation, negative mining and pre/post-processing can be swapped and measured.

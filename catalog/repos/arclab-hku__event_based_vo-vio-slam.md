@@ -28,4 +28,4 @@ Dataset and index of event-based VO, VIO and SLAM work from HKU ArcLab, includin
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

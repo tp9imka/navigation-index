@@ -56,4 +56,4 @@ Python asyncio package for TAK integration: CoT send/receive over TCP, UDP, TLS 
 
 _Indexed by lane(s): defense-context, planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

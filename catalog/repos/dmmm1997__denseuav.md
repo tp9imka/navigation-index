@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 237 | Python | Apache-2.0 | 2025-12-12 | False | active-research | medium |
+| 238 | Python | Apache-2.0 | 2025-12-12 | False | active-research | medium |
 
 Dataset and baseline (TIP 2023) for UAV self-positioning in low-altitude urban environments using dense sampling of drone and satellite views.
 
@@ -35,4 +35,4 @@ Dataset and baseline (TIP 2023) for UAV self-positioning in low-altitude urban e
 
 _Indexed by lane(s): alt-nav, sim-data_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

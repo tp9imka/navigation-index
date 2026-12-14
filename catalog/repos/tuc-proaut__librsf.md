@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 340 | C++ | GPL-3.0 | 2026-04-06 | False | active-research | medium |
+| 341 | C++ | GPL-3.0 | 2026-04-06 | False | active-research | medium |
 
 Ceres-based robust sensor fusion library: factor graph formulation, sliding-window filter with marginalization, and robust error models including self-tuning Gaussian mixtures for non-Gaussian, outlier-heavy measurements.
 
@@ -30,4 +30,4 @@ Ceres-based robust sensor fusion library: factor graph formulation, sliding-wind
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

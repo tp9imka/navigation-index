@@ -30,4 +30,4 @@ Python toolkit for classic celestial navigation sight reduction, usable offline 
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

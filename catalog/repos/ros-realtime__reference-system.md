@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 102 | C++ | Apache-2.0 | 2023-09-17 | False | archived | low |
+| 103 | C++ | Apache-2.0 | 2023-09-17 | False | archived | low |
 
 ROS 2 Real-Time Working Group benchmark that simulates an autonomous-driving node graph to compare executors, middleware and OS settings on latency and dropped messages.
 
@@ -31,4 +31,4 @@ ROS 2 Real-Time Working Group benchmark that simulates an autonomous-driving nod
 
 _Indexed by lane(s): flight-embedded_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

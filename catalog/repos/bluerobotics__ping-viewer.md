@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 67 | C++ | GPL-3.0 | 2026-08-12 | False | production | low |
+| 66 | C++ | GPL-3.0 | 2026-08-12 | False | production | low |
 
 Desktop application to view and record data from Blue Robotics Ping echosounder and Ping360 sonar.
 
@@ -28,4 +28,4 @@ Desktop application to view and record data from Blue Robotics Ping echosounder 
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

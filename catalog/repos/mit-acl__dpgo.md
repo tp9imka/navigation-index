@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 208 | C++ | MIT | 2024-06-17 | False | research-prototype | low |
+| 209 | C++ | MIT | 2024-06-17 | False | research-prototype | low |
 
 Distributed pose-graph optimization library with certifiably correct solutions for multi-robot SLAM.
 
@@ -26,4 +26,4 @@ Distributed pose-graph optimization library with certifiably correct solutions f
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

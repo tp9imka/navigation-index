@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 209 | Python | ? | 2025-07-28 | False | educational | high |
+| 208 | Python | ? | 2025-07-28 | False | educational | high |
 
 Small example of driving PX4 velocity setpoints from ROS 2 teleop, with SITL launch files.
 
@@ -25,4 +25,4 @@ Small example of driving PX4 velocity setpoints from ROS 2 teleop, with SITL lau
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

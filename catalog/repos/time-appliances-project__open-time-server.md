@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 16 |  | MIT | 2025-02-17 | False | production | low |
+| 17 |  | MIT | 2025-02-17 | False | production | low |
 
 OCP specification for an open time server: COTS server, a NIC with hardware timestamps and PPS in/out, and the Time Card as the GNSS/oscillator source.
 
@@ -30,4 +30,4 @@ OCP specification for an open time server: COTS server, a NIC with hardware time
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 6 | Jupyter Notebook | ? | 2022-04-29 | False | archived | low |
+| 5 | Jupyter Notebook | ? | 2022-04-29 | False | archived | low |
 
 Jupyter-based real-time OSNMA authentication of u-blox receiver data in Python.
 
@@ -33,4 +33,4 @@ Jupyter-based real-time OSNMA authentication of u-blox receiver data in Python.
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

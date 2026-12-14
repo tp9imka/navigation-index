@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,627 | Python | Apache-2.0 | 2026-12-03 | False | active-research | medium |
+| 1,628 | Python | Apache-2.0 | 2026-12-03 | False | active-research | medium |
 
 PyTorch library for differentiable robotics on Lie groups: IMU pre-integration, EKF/UKF modules and second-order optimizers that can sit inside a training loop.
 
@@ -29,4 +29,4 @@ PyTorch library for differentiable robotics on Lie groups: IMU pre-integration, 
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

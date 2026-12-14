@@ -29,4 +29,4 @@ ROS 2 + Gazebo packages for ArduPilot SITL integration and testing.
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

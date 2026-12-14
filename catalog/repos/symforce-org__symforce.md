@@ -29,4 +29,4 @@ Symbolic computation and code generation library with a fast sparse nonlinear le
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

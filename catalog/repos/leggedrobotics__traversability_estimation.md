@@ -24,4 +24,4 @@ ETH package that computes traversability from elevation maps using slope, roughn
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

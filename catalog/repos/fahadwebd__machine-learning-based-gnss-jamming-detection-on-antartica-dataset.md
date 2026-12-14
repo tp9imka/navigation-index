@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1 | Python | ? | 2026-08-13 | False | research-prototype | medium |
+| 0 | Python | ? | 2026-08-13 | False | research-prototype | medium |
 
 Thesis code for ML jamming detection and temporal generalisation using real maritime receiver diagnostics (u-blox MON-RF, MON-SPAN, RXM-MEASX) from a public Antarctica voyage dataset.
 
@@ -20,4 +20,4 @@ Thesis code for ML jamming detection and temporal generalisation using real mari
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

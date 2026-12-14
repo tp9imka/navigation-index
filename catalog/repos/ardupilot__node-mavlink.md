@@ -24,4 +24,4 @@ TypeScript/Node.js MAVLink bindings and tools.
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

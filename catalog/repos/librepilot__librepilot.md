@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 360 | C | NOASSERTION | 2023-12-14 | False | archived | low |
+| 359 | C | NOASSERTION | 2023-12-14 | False | archived | low |
 
 GitHub mirror of LibrePilot, the community continuation of OpenPilot for CC3D/Revolution boards, with the GCS bundled. Main development was on Bitbucket and has been quiet for years.
 
@@ -24,4 +24,4 @@ GitHub mirror of LibrePilot, the community continuation of OpenPilot for CC3D/Re
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

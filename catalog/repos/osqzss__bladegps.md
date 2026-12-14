@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 157 | C | MIT | 2026-12-07 | False | archived | low |
+| 163 | C | MIT | 2026-12-08 | False | archived | low |
 
 Real-time GPS L1 signal simulator variant of GPS-SDR-SIM for bladeRF hardware.
 
@@ -24,4 +24,4 @@ Real-time GPS L1 signal simulator variant of GPS-SDR-SIM for bladeRF hardware.
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

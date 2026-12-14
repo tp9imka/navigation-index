@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 817 | C++ | GPL-3.0 | 2023-01-23 | False | archived | low |
+| 819 | C++ | GPL-3.0 | 2023-01-23 | False | archived | low |
 
 Code for 'Learning High-Speed Flight in the Wild': a policy trained in simulation from a privileged expert that maps depth and state to collision-free trajectories.
 
@@ -28,4 +28,4 @@ Code for 'Learning High-Speed Flight in the Wild': a policy trained in simulatio
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

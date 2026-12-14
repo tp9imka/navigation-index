@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 32 | Python | ? | 2025-09-22 | False | research-prototype | low |
+| 33 | Python | ? | 2025-09-22 | False | research-prototype | low |
 
 Semantic-weighted adaptive particle filter for 4-DoF UAV localization against satellite maps, with the MAFS dataset.
 
@@ -24,4 +24,4 @@ Semantic-weighted adaptive particle filter for 4-DoF UAV localization against sa
 
 _Indexed by lane(s): innovation-pa-wider_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 72 | C | Apache-2.0 | 2023-08-23 | False | research-prototype | medium |
+| 71 | C | Apache-2.0 | 2023-08-23 | False | research-prototype | medium |
 
 Example Linux transmitter for Remote ID over Bluetooth and Wi-Fi.
 
@@ -28,4 +28,4 @@ Example Linux transmitter for Remote ID over Bluetooth and Wi-Fi.
 
 _Indexed by lane(s): autopilots, domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

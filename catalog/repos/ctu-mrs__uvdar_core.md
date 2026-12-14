@@ -30,4 +30,4 @@ Mutual relative localization for UAV swarms using blinking ultraviolet LEDs and 
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

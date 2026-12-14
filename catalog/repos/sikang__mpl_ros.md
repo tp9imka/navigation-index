@@ -30,4 +30,4 @@ ROS wrapper and examples for search-based kinodynamic planning: graph search ove
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

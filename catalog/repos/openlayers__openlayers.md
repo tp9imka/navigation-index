@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 12,699 | JavaScript | BSD-2-Clause | 2026-12-06 | False | production | medium |
+| 12,702 | JavaScript | BSD-2-Clause | 2026-12-12 | False | production | medium |
 
 Feature-rich web mapping library supporting many projections, WMS/WMTS, vector tiles and editing.
 
@@ -30,4 +30,4 @@ Feature-rich web mapping library supporting many projections, WMS/WMTS, vector t
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 152 | Python | MIT | 2023-04-12 | False | research-prototype | medium |
+| 153 | Python | MIT | 2023-04-12 | False | research-prototype | medium |
 
 Open-source visual place recognition evaluation framework from the IJCV paper, with many datasets and techniques integrated.
 
@@ -28,4 +28,4 @@ Open-source visual place recognition evaluation framework from the IJCV paper, w
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

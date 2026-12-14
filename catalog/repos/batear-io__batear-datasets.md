@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 12 | Python | MIT | 2026-04-30 | False | research-prototype | high |
+| 11 | Python | MIT | 2026-04-30 | False | research-prototype | high |
 
 Small Git LFS collection of drone and background audio for ESP32-S3 acoustic detection: about 89 WAV clips of DJI Mavic Pro, Mini 4 Pro and 5-inch FPV flights, ambient (urban, rural, fireworks, bat sites) and synthetic sweeps, plus resample and spectrogram tools.
 
@@ -28,4 +28,4 @@ Small Git LFS collection of drone and background audio for ESP32-S3 acoustic det
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

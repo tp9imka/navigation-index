@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 215 | Python | MIT | 2026-12-04 | False | active-research | medium |
+| 219 | Python | MIT | 2026-12-14 | False | active-research | medium |
 
 JAX-based batched, differentiable quadrotor simulator from TUM LSY with first-principles and identified Crazyflie models, plus MuJoCo/MJX rendering, raycasting and contacts.
 
@@ -31,4 +31,4 @@ JAX-based batched, differentiable quadrotor simulator from TUM LSY with first-pr
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

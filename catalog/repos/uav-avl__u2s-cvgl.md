@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 24 | Python | ? | 2026-03-12 | False | active-research | medium |
+| 25 | Python | ? | 2026-03-12 | False | active-research | medium |
 
 Scale-aware cross-view geo-localization method for matching UAV views to satellite imagery when the altitude-driven scale difference is unknown.
 
@@ -28,4 +28,4 @@ Scale-aware cross-view geo-localization method for matching UAV views to satelli
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

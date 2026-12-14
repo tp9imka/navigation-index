@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,172 | Rust | Apache-2.0 | 2026-12-04 | False | production | medium |
+| 1,173 | Rust | Apache-2.0 | 2026-12-14 | False | production | medium |
 
 A memory-safe NTP client and server in Rust with NTS support, from the Pendulum project (Trifecta Tech Foundation).
 
@@ -35,4 +35,4 @@ A memory-safe NTP client and server in Rust with NTS support, from the Pendulum 
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

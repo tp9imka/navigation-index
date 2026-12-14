@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 138 | Jupyter Notebook | MIT | 2026-04-13 | False | production | medium |
+| 137 | Jupyter Notebook | MIT | 2026-04-13 | False | production | medium |
 
 Tools for the Mapillary Street-level Sequences dataset for lifelong visual place recognition.
 
@@ -24,4 +24,4 @@ Tools for the Mapillary Street-level Sequences dataset for lifelong visual place
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

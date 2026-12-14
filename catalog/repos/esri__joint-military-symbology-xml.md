@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 191 | C# | Apache-2.0 | 2024-09-19 | True | archived | low |
+| 192 | C# | Apache-2.0 | 2024-09-19 | True | archived | low |
 
 Esri data encapsulation of MIL-STD-2525D and APP-6(D) symbology: symbol IDs, entity tables and SVG assets.
 
@@ -29,4 +29,4 @@ Esri data encapsulation of MIL-STD-2525D and APP-6(D) symbology: symbol IDs, ent
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 10 | Python | Apache-2.0 | 2025-12-12 | False | research-prototype | low |
+| 12 | Python | Apache-2.0 | 2025-12-12 | False | research-prototype | low |
 
 ROS 2 MCP server from the Lincoln Centre for Autonomous Systems: tools to list and echo topics, inspect message/service/action interfaces, fetch camera images for VLM analysis and send simple drive commands, plus canned analysis prompts. Runs as a ROS 2 package or via Docker Compose (SSE on port 8000).
 
@@ -28,4 +28,4 @@ ROS 2 MCP server from the Lincoln Centre for Autonomous Systems: tools to list a
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

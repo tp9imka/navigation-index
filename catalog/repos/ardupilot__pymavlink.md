@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 749 | Python | NOASSERTION | 2026-12-06 | False | production | high |
+| 753 | Python | NOASSERTION | 2026-12-13 | False | production | high |
 
 Python MAVLink implementation plus tools for connections, log parsing (DataFlash/tlog) and code generation.
 
@@ -58,4 +58,4 @@ Python MAVLink implementation plus tools for connections, log parsing (DataFlash
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -30,4 +30,4 @@ Original ROS 1 implementation of 'Safe Low-Altitude Navigation in Steep Terrain 
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

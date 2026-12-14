@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 300 | Rust | Apache-2.0 | 2026-12-05 | False | production | medium |
+| 303 | Rust | Apache-2.0 | 2026-12-09 | False | production | medium |
 
 Rust implementation of MAVLink with generated dialects and serial/UDP/TCP connections.
 
@@ -29,4 +29,4 @@ Rust implementation of MAVLink with generated dialects and serial/UDP/TCP connec
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

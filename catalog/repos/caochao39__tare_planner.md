@@ -37,4 +37,4 @@ Hierarchical exploration planner from CMU's Team Explorer, which earned the most
 
 _Indexed by lane(s): defense-context_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

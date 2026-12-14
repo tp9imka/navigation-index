@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 106 | C++ | GPL-3.0 | 2022-04-22 | False | research-prototype | medium |
+| 107 | C++ | GPL-3.0 | 2022-04-22 | False | research-prototype | medium |
 
 Experimental GPS-disciplined oscillator: STM32 Black Pill, u-blox NEO-M8, a DAC and a used 10 MHz OCXO, with Arduino-framework firmware counting the OCXO against the 1PPS.
 
@@ -36,4 +36,4 @@ Experimental GPS-disciplined oscillator: STM32 Black Pill, u-blox NEO-M8, a DAC 
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

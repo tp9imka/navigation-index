@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 65 | Python | ? | 2024-03-13 | False | research-prototype | low |
+| 66 | Python | ? | 2024-03-13 | False | research-prototype | low |
 
 Self-supervised traversability prediction for wheeled field robots that learns from RGB-D, with labels from kinodynamic traction estimates. The repo holds only the network models, one training notebook and a dataset download link; the traction estimator and navigation stack are not included.
 
@@ -24,4 +24,4 @@ Self-supervised traversability prediction for wheeled field robots that learns f
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

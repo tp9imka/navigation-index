@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 295 | Python | GPL-3.0 | 2022-10-28 | False | research-prototype | high |
+| 296 | Python | GPL-3.0 | 2022-10-28 | False | research-prototype | high |
 
 ROS and Python scripts that convert external localisation (fiducials, T265 VIO, SLAM, depth) into MAVROS/MAVLink pose messages, tested on ArduPilot.
 
@@ -43,4 +43,4 @@ ROS and Python scripts that convert external localisation (fiducials, T265 VIO, 
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

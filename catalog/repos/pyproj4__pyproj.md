@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,247 | Python | MIT | 2026-12-04 | False | production | high |
+| 1,249 | Python | MIT | 2026-12-14 | False | production | high |
 
 Python interface to PROJ for CRS definitions, coordinate transformations and geodesic computations.
 
@@ -39,4 +39,4 @@ Python interface to PROJ for CRS definitions, coordinate transformations and geo
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

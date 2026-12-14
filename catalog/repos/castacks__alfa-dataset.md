@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 20 |  | ? | 2020-07-23 | False | archived | medium |
+| 21 |  | ? | 2020-07-23 | False | archived | medium |
 
 Landing page for the AIR Lab Failure and Anomaly dataset: 47 processed autonomous fixed-wing flight sequences (ArduPilot on Pixhawk) with engine and control-surface faults, plus raw bags, telemetry and Dataflash logs.
 
@@ -30,4 +30,4 @@ Landing page for the AIR Lab Failure and Anomaly dataset: 47 processed autonomou
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

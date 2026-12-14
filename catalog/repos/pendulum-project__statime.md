@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 336 | Rust | NOASSERTION | 2026-12-04 | False | active-research | medium |
+| 335 | Rust | NOASSERTION | 2026-12-14 | False | active-research | medium |
 
 A PTP (IEEE 1588-2019) implementation in Rust: a platform-agnostic library with a Linux daemon and an STM32 example for embedded targets.
 
@@ -32,4 +32,4 @@ A PTP (IEEE 1588-2019) implementation in Rust: a platform-agnostic library with 
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

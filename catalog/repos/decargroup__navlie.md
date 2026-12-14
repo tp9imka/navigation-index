@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 196 | Python | MIT | 2026-04-30 | False | active-research | high |
+| 197 | Python | MIT | 2026-04-30 | False | active-research | high |
 
 Python state estimation package on Lie groups (McGill DECAR): EKF, iterated EKF, sigma-point filters, batch estimation, and IMU kinematics models.
 
@@ -39,4 +39,4 @@ Python state estimation package on Lie groups (McGill DECAR): EKF, iterated EKF,
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

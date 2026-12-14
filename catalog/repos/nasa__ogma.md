@@ -36,4 +36,4 @@ NASA tool that turns formal requirements (FRET output, diagrams, temporal-logic 
 
 _Indexed by lane(s): flight-embedded_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

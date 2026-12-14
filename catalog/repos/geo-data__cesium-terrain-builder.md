@@ -30,4 +30,4 @@ Command-line tools to convert GDAL-readable DEMs into Cesium heightmap terrain t
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

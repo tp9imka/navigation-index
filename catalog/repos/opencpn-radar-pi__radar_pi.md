@@ -30,4 +30,4 @@ OpenCPN plugin that connects to Navico and some Garmin and Raymarine marine rada
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

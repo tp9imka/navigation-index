@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 360 | C | Apache-2.0 | 2024-11-11 | True | archived | low |
+| 359 | C | Apache-2.0 | 2024-11-11 | True | archived | low |
 
 u-blox's portable C libraries for building applications on their GNSS and cellular modules across MCU platforms.
 
@@ -29,4 +29,4 @@ u-blox's portable C libraries for building applications on their GNSS and cellul
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

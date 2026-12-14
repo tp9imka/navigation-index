@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 642 | C | GPL-3.0 | 2026-12-05 | False | production | medium |
+| 643 | C | GPL-3.0 | 2026-12-13 | False | production | medium |
 
 LoRa-based bidirectional link carrying RC and full MAVLink serial data on 2.4 GHz, 868/915 MHz and 433 MHz.
 
@@ -31,4 +31,4 @@ LoRa-based bidirectional link carrying RC and full MAVLink serial data on 2.4 GH
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

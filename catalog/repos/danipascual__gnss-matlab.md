@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 258 | MATLAB | NOASSERTION | 2019-01-16 | False | archived | low |
+| 260 | MATLAB | NOASSERTION | 2019-01-16 | False | archived | low |
 
 MATLAB code to generate GNSS PRN and secondary codes, dataless signals and spectra, with real captures.
 
@@ -28,4 +28,4 @@ MATLAB code to generate GNSS PRN and secondary codes, dataless signals and spect
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

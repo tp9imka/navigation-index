@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 63 | Go | Apache-2.0 | 2026-02-17 | False | active-research | medium |
+| 62 | Go | Apache-2.0 | 2026-02-17 | False | active-research | medium |
 
 Go library implementing NTRIP client, server and caster components.
 
@@ -24,4 +24,4 @@ Go library implementing NTRIP client, server and caster components.
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 66 | Jupyter Notebook | MIT | 2023-07-19 | False | archived | medium |
+| 67 | Jupyter Notebook | MIT | 2023-07-19 | False | archived | medium |
 
 Deep-learning approach to aircraft magnetic disturbance compensation built around the MagNav challenge data.
 
@@ -30,4 +30,4 @@ Deep-learning approach to aircraft magnetic disturbance compensation built aroun
 
 _Indexed by lane(s): alt-nav, defense-context_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

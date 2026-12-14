@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 138 | Python | ? | 2024-07-19 | False | research-prototype | high |
+| 140 | Python | ? | 2024-07-19 | False | research-prototype | high |
 
 Geo-localization system for aerial platforms that first retrieves the right satellite map region with a deep descriptor and then aligns the drone orthophoto to it to extract coordinates; evaluated on reorganized public AgEagle datasets and a field test.
 
@@ -37,4 +37,4 @@ Geo-localization system for aerial platforms that first retrieves the right sate
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

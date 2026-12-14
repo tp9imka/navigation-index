@@ -32,4 +32,4 @@ PDDL-based symbolic planning system for ROS 2: domain/problem management, plan g
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 71 | C++ | Apache-2.0 | 2025-09-16 | False | educational | high |
+| 70 | C++ | Apache-2.0 | 2025-09-16 | False | educational | high |
 
 Materials for an eight-task ROS 2 state estimation workshop at ROSCon UK 2025, with a Docker image, recorded bags and step-by-step exercises using robot_localization and fuse.
 
@@ -30,4 +30,4 @@ Materials for an eight-task ROS 2 state estimation workshop at ROSCon UK 2025, w
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

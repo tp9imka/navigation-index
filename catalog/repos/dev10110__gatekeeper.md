@@ -24,4 +24,4 @@ Supplementary materials for the gatekeeper paper: PDF with appendix, videos and 
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

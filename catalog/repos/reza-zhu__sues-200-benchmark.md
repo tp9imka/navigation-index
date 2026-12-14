@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 96 | Python | MIT | 2026-09-08 | False | active-research | medium |
+| 97 | Python | MIT | 2026-09-08 | False | active-research | medium |
 
 Multi-height, multi-scene drone-satellite cross-view dataset and evaluation code, capturing drone imagery at several altitudes.
 
@@ -35,4 +35,4 @@ Multi-height, multi-scene drone-satellite cross-view dataset and evaluation code
 
 _Indexed by lane(s): alt-nav, sim-data_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

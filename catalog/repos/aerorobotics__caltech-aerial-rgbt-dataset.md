@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 94 | Python | NOASSERTION | 2025-01-10 | False | active-research | medium |
+| 96 | Python | NOASSERTION | 2025-01-10 | False | active-research | medium |
 
 Aerial RGB plus thermal dataset from natural terrain (rivers, coasts, deserts, forests) with GPS and inertial data, plus benchmarks for segmentation, RGB-to-thermal translation and VIO.
 
@@ -29,4 +29,4 @@ Aerial RGB plus thermal dataset from natural terrain (rivers, coasts, deserts, f
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

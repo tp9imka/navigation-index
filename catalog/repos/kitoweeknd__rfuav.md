@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 470 | Python | Apache-2.0 | 2026-10-28 | False | active-research | medium |
+| 473 | Python | Apache-2.0 | 2026-10-28 | False | active-research | medium |
 
 Code for the RFUAV benchmark dataset for UAV detection and identification from RF signals, using a two-stage STFT spectrogram detection and classification model.
 
@@ -37,4 +37,4 @@ Code for the RFUAV benchmark dataset for UAV detection and identification from R
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._

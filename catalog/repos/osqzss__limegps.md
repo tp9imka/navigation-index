@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 134 | C | MIT | 2022-10-04 | True | archived | low |
+| 133 | C | MIT | 2022-10-04 | True | archived | low |
 
 Real-time GPS L1 signal simulator variant for LimeSDR.
 
@@ -24,4 +24,4 @@ Real-time GPS L1 signal simulator variant for LimeSDR.
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-07._
+_GitHub metadata fetched 2026-12-14._
