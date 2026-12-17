@@ -3,9 +3,9 @@
  "generated_by": "tools/traffic.py",
  "repo": "tp9imka/navigation-index",
  "since": "2026-11-16",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "totals": {
-  "clones": 394,
+  "clones": 403,
   "views": 94
  },
  "window_14d": {
@@ -223,6 +223,13 @@
    "date": "2026-12-15",
    "clones": 6,
    "unique_cloners": 4,
+   "views": 0,
+   "unique_visitors": 0
+  },
+  {
+   "date": "2026-12-16",
+   "clones": 9,
+   "unique_cloners": 5,
    "views": 0,
    "unique_visitors": 0
   }
