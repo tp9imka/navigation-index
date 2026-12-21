@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,045 | C++ | NOASSERTION | 2026-12-11 | False | production | high |
+| 2,048 | C++ | NOASSERTION | 2026-12-20 | False | production | high |
 
 Cartographic projection and coordinate transformation library with datum grids, time-dependent transformations and a pipeline syntax.
 
@@ -38,4 +38,4 @@ Cartographic projection and coordinate transformation library with datum grids, 
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

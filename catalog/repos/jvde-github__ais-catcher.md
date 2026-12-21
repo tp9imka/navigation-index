@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 826 | C++ | GPL-3.0 | 2026-12-13 | False | production | high |
+| 831 | C++ | GPL-3.0 | 2026-12-20 | False | production | high |
 
 AIS receiver and decoder for cheap SDRs (RTL-SDR, Airspy, HackRF, SDRplay, SoapySDR) with a built-in web map, JSON/NMEA output and feed sharing.
 
@@ -43,4 +43,4 @@ AIS receiver and decoder for cheap SDRs (RTL-SDR, Airspy, HackRF, SDRplay, Soapy
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

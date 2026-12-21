@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 5,173 | C++ | Apache-2.0 | 2026-12-14 | False | production | high |
+| 5,191 | C++ | Apache-2.0 | 2026-12-21 | False | production | high |
 
 Qt/QML cross-platform GCS (desktop, Android, iOS) for PX4 and ArduPilot: setup, mission planning, video and telemetry.
 
@@ -42,4 +42,4 @@ Qt/QML cross-platform GCS (desktop, Android, iOS) for PX4 and ArduPilot: setup, 
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 31 | Python | GPL-3.0 | 2026-07-27 | False | active-research | high |
+| 33 | Python | GPL-3.0 | 2026-07-27 | False | active-research | high |
 
 ROS 2 integration examples for ArduPilot, including Cartographer-based non-GPS navigation and Nav2 setups.
 
@@ -40,4 +40,4 @@ ROS 2 integration examples for ArduPilot, including Cartographer-based non-GPS n
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

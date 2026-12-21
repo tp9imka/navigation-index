@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 657 | Shell | BSD-3-Clause | 2026-12-08 | False | production | medium |
+| 660 | Shell | BSD-3-Clause | 2026-12-17 | False | production | medium |
 
 Czech Technical University's multi-robot UAV platform with control, estimation (including GNSS-denied modes), planning and simulation, field-tested in outdoor swarm deployments.
 
@@ -32,4 +32,4 @@ Czech Technical University's multi-robot UAV platform with control, estimation (
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

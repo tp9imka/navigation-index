@@ -31,4 +31,4 @@ Russian graduate thesis code: 'Development of a UAV inertial navigation module u
 
 _Indexed by lane(s): ua-ru-sources_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,657 | C | NOASSERTION | 2026-12-13 | False | production | high |
+| 2,672 | C | NOASSERTION | 2026-12-13 | False | production | high |
 
 C library for detecting AprilTag fiducial markers and estimating the 6-DoF pose of each tag relative to a calibrated camera. Ships several tag families and Python bindings.
 
@@ -35,4 +35,4 @@ C library for detecting AprilTag fiducial markers and estimating the 6-DoF pose 
 
 _Indexed by lane(s): close-area-localization_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

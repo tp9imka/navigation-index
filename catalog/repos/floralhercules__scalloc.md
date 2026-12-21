@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 10 | Python | NOASSERTION | 2026-12-13 | False | active-research | medium |
+| 11 | Python | NOASSERTION | 2026-12-13 | False | active-research | medium |
 
 Continuous geo-localization of oblique thermal UAV sequences against a 2D satellite map (VGGT reconstruction + MINIMA-RoMa matching), with the Thermal-Oblique dataset: 216 trajectories, 28,112 frames.
 
@@ -29,4 +29,4 @@ Continuous geo-localization of oblique thermal UAV sequences against a 2D satell
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

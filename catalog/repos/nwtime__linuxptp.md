@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 43 | C | GPL-2.0 | 2026-12-13 | False | production | high |
+| 43 | C | GPL-2.0 | 2026-12-15 | False | production | high |
 
 The standard Linux implementation of IEEE 1588 PTP: ptp4l (boundary/ordinary/transparent clock), phc2sys (sync system clock to a NIC hardware clock), ts2phc (discipline a PHC from 1PPS + NMEA), pmc for management queries, and timemaster. richardcochran/linuxptp on GitHub carries the same tree.
 
@@ -61,4 +61,4 @@ The standard Linux implementation of IEEE 1588 PTP: ptp4l (boundary/ordinary/tra
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

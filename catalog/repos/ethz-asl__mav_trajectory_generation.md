@@ -35,4 +35,4 @@ C++ library for polynomial (minimum-snap style) trajectory generation for multir
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

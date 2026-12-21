@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 458 | C++ | MIT | 2026-12-02 | False | active-research | medium |
+| 459 | C++ | MIT | 2026-12-02 | False | active-research | medium |
 
 Loop-closure detection using bird's-eye-view density images of local LiDAR maps.
 
@@ -29,4 +29,4 @@ Loop-closure detection using bird's-eye-view density images of local LiDAR maps.
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

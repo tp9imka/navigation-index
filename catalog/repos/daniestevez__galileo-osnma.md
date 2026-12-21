@@ -36,4 +36,4 @@ Rust implementation of Galileo OSNMA that can run on embedded no_std targets, wi
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

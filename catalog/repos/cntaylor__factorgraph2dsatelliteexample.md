@@ -29,4 +29,4 @@ Companion code to the NAVIGATION 2024 factor-graph tutorial: a simple orbit simu
 
 _Indexed by lane(s): nav-differentiators_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

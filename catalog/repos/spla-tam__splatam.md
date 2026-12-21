@@ -29,4 +29,4 @@ Dense RGB-D SLAM that tracks and maps using 3D Gaussians and differentiable rend
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 102 | Python | Apache-2.0 | 2026-12-12 | False | active-research | high |
+| 102 | Python | Apache-2.0 | 2026-12-17 | False | active-research | high |
 
 Gateway that takes drone Remote ID / DroneID detections from WarDragon-style sensors and publishes them as CoT to TAK and other outputs.
 
@@ -42,4 +42,4 @@ Gateway that takes drone Remote ID / DroneID detections from WarDragon-style sen
 
 _Indexed by lane(s): defense-context, domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

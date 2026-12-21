@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,777 | C++ | BSD-3-Clause | 2024-08-17 | False | archived | low |
+| 2,775 | C++ | BSD-3-Clause | 2024-08-17 | False | archived | low |
 
 Lightweight ground-optimized LiDAR odometry and mapping that segments ground to speed up feature extraction on UGVs.
 
@@ -24,4 +24,4 @@ Lightweight ground-optimized LiDAR odometry and mapping that segments ground to 
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

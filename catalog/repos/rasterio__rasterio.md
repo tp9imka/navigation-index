@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 2,602 | Python | NOASSERTION | 2026-12-14 | False | production | high |
+| 2,608 | Python | NOASSERTION | 2026-12-14 | False | production | high |
 
 Pythonic raster I/O on top of GDAL: read/write GeoTIFF and COG, windowed reads, masks and affine georeferencing.
 
@@ -54,4 +54,4 @@ Pythonic raster I/O on top of GDAL: read/write GeoTIFF and COG, windowed reads, 
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

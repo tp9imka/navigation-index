@@ -36,4 +36,4 @@ Index repo for Kimera-Multi, a distributed multi-robot metric-semantic SLAM syst
 
 _Indexed by lane(s): domains-swarm, slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

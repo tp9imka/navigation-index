@@ -28,4 +28,4 @@ Main web server and client (Node.js, Socket.IO) of the Clover Rescue Team's Copt
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

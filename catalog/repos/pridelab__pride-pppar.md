@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 449 | C | GPL-3.0 | 2026-12-14 | False | production | medium |
+| 451 | C | GPL-3.0 | 2026-12-14 | False | production | medium |
 
 Wuhan University's open-source multi-GNSS precise point positioning package with ambiguity resolution, aimed at geodetic-grade post-processing.
 
@@ -28,4 +28,4 @@ Wuhan University's open-source multi-GNSS precise point positioning package with
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

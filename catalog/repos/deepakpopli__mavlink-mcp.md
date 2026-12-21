@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 6 | Python | MIT | 2026-10-08 | False | research-prototype | medium |
+| 7 | Python | MIT | 2026-10-08 | False | research-prototype | medium |
 
 MCP server for flying ArduPilot vehicles from AI agents over MAVLink, covering missions, camera vision and SITL workflows.
 
@@ -30,4 +30,4 @@ MCP server for flying ArduPilot vehicles from AI agents over MAVLink, covering m
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

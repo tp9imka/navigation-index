@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4 |  | MIT | 2025-12-07 | False | research-prototype | high |
+| 5 |  | MIT | 2025-12-07 | False | research-prototype | high |
 
 Raw GNSS measurement logs from Android phones and smartwatches recorded under spoofing scenarios on L1, L5 and dual-band.
 
@@ -37,4 +37,4 @@ Raw GNSS measurement logs from Android phones and smartwatches recorded under sp
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

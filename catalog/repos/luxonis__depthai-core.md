@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 367 | C++ | MIT | 2026-12-14 | False | production | medium |
+| 368 | C++ | MIT | 2026-12-21 | False | production | medium |
 
 C++ core library and Python bindings for Luxonis OAK cameras: on-device stereo depth, neural inference and feature tracking pipelines.
 
@@ -33,4 +33,4 @@ C++ core library and Python bindings for Luxonis OAK cameras: on-device stereo d
 
 _Indexed by lane(s): coordinator_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

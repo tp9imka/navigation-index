@@ -31,4 +31,4 @@ Python library and examples for Blue Robotics Ping echosounder and Ping360 scann
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

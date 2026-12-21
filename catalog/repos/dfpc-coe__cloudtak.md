@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 144 | TypeScript | AGPL-3.0 | 2026-12-12 | False | production | medium |
+| 146 | TypeScript | AGPL-3.0 | 2026-12-21 | False | production | medium |
 
 Browser-based TAK-compatible common operating picture with ETL connectors that push external data feeds into TAK.
 
@@ -30,4 +30,4 @@ Browser-based TAK-compatible common operating picture with ETL connectors that p
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

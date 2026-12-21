@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 16 | MATLAB | ? | 2025-02-12 | False | research-prototype | medium |
+| 17 | MATLAB | ? | 2025-02-12 | False | research-prototype | medium |
 
 MATLAB code accompanying the paper comparing IEKF and equivariant filters for GNSS-aided inertial navigation.
 
@@ -24,4 +24,4 @@ MATLAB code accompanying the paper comparing IEKF and equivariant filters for GN
 
 _Indexed by lane(s): innovation-pa-wider_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 37 | C | GPL-2.0 | 2026-12-14 | False | production | medium |
+| 37 | C | GPL-2.0 | 2026-12-16 | False | production | medium |
 
 Clock and network simulator from the chrony author: runs real NTP/PTP daemons against simulated clocks and network delays to test synchronization behaviour. Mirror of gitlab.com/chrony/clknetsim.
 
@@ -33,4 +33,4 @@ Clock and network simulator from the chrony author: runs real NTP/PTP daemons ag
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

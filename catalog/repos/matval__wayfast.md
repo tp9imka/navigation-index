@@ -24,4 +24,4 @@ Self-supervised traversability prediction for wheeled field robots that learns f
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

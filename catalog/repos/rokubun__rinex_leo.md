@@ -20,4 +20,4 @@ Proposal for RINEX format modifications to carry LEO-PNT observables and ephemer
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

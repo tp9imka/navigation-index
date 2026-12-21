@@ -30,4 +30,4 @@ Materials for an eight-task ROS 2 state estimation workshop at ROSCon UK 2025, w
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 897 | C++ | LGPL-2.1 | 2026-12-01 | False | production | medium |
+| 901 | C++ | LGPL-2.1 | 2026-12-15 | False | production | medium |
 
 Nav2 costmap layer using OpenVDB voxel grids with time decay to represent 3D obstacles from depth and LiDAR sensors.
 
@@ -28,4 +28,4 @@ Nav2 costmap layer using OpenVDB voxel grids with time decay to represent 3D obs
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

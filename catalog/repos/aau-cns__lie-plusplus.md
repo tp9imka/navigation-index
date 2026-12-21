@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 305 | C++ | Apache-2.0 | 2026-07-03 | False | active-research | low |
+| 306 | C++ | Apache-2.0 | 2026-07-03 | False | active-research | low |
 
 Header-only C++ / Eigen library for Lie group operations used by the AAU equivariant filters.
 
@@ -29,4 +29,4 @@ Header-only C++ / Eigen library for Lie group operations used by the AAU equivar
 
 _Indexed by lane(s): innovation-pa-wider_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

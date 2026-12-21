@@ -30,4 +30,4 @@ Pipeline that flags radio-frequency interference in Sentinel-1 C-band SAR scenes
 
 _Indexed by lane(s): round3-expansion_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

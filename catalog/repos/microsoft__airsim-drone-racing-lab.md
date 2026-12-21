@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 240 | Python | MIT | 2023-08-14 | True | archived | low |
+| 239 | Python | MIT | 2023-08-14 | True | archived | low |
 
 Archived AirSim-based framework used for the NeurIPS 2019 Game of Drones competition: gate tracks, perception, planning and head-to-head racing tiers.
 
@@ -28,4 +28,4 @@ Archived AirSim-based framework used for the NeurIPS 2019 Game of Drones competi
 
 _Indexed by lane(s): close-area-sims_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

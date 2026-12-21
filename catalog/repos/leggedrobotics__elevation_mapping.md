@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 47 | C++ | BSD-3-Clause | 2022-10-08 | False | archived | low |
+| 48 | C++ | BSD-3-Clause | 2022-10-08 | False | archived | low |
 
 Robot-centric elevation mapping for rough terrain navigation, started at ETH Zurich and now maintained by ANYbotics, that fuses range data into a probabilistic 2.5D map. This entry is the leggedrobotics fork of ANYbotics/elevation_mapping.
 
@@ -29,4 +29,4 @@ Robot-centric elevation mapping for rough terrain navigation, started at ETH Zur
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

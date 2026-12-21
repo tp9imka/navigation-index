@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 277 | Python | Apache-2.0 | 2026-12-11 | False | production | high |
+| 278 | Python | Apache-2.0 | 2026-12-20 | False | production | high |
 
 LTTng-based instrumentation for ROS 2: tracepoints in rclcpp/rcl/rmw plus tools to record and analyse callback durations and message flow end to end.
 
@@ -29,4 +29,4 @@ LTTng-based instrumentation for ROS 2: tracepoints in rclcpp/rcl/rmw plus tools 
 
 _Indexed by lane(s): flight-embedded_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4,622 | C++ | NOASSERTION | 2026-12-14 | False | production | medium |
+| 4,627 | C++ | NOASSERTION | 2026-12-20 | False | production | medium |
 
 Google's nonlinear least-squares and general optimization library with automatic differentiation and robust loss functions.
 
@@ -34,4 +34,4 @@ Google's nonlinear least-squares and general optimization library with automatic
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

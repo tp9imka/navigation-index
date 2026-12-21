@@ -29,4 +29,4 @@ Prometheus exporter for chrony tracking, sources and server statistics.
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

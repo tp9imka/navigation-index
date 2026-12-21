@@ -35,4 +35,4 @@ ROS 2 wrapper package that exposes ORB-SLAM3 as nodes for monocular, stereo and 
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

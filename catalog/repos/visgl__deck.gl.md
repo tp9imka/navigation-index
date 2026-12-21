@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 14,887 | TypeScript | MIT | 2026-12-14 | False | production | high |
+| 14,908 | TypeScript | MIT | 2026-12-21 | False | production | high |
 
 GPU-powered large-scale data visualization framework with layers for points, paths, trips, hexbins and 3D tiles, usable over MapLibre or standalone.
 
@@ -36,4 +36,4 @@ GPU-powered large-scale data visualization framework with layers for points, pat
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4,639 | Python | NOASSERTION | 2026-12-08 | False | production | medium |
+| 4,671 | Python | NOASSERTION | 2026-12-18 | False | production | medium |
 
 NVIDIA's Omniverse-based robot simulator, now open source, with RTX sensor simulation (cameras, lidar, IMU) and ROS 2 bridges.
 
@@ -34,4 +34,4 @@ NVIDIA's Omniverse-based robot simulator, now open source, with RTX sensor simul
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

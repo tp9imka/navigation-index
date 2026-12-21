@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 30 | C | GPL-3.0 | 2019-04-06 | False | research-prototype | medium |
+| 31 | C | GPL-3.0 | 2019-04-06 | False | research-prototype | medium |
 
 Modified librtlsdr that switches between two frequencies during one recording without losing samples, so a reference transmitter and the target land in the same stream.
 
@@ -28,4 +28,4 @@ Modified librtlsdr that switches between two frequencies during one recording wi
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

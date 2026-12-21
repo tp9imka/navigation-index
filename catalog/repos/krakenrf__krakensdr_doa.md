@@ -43,4 +43,4 @@ Direction-of-arrival processing and web UI for the five-channel coherent KrakenS
 
 _Indexed by lane(s): defense-context_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

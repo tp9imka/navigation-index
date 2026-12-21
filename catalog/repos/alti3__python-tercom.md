@@ -53,4 +53,4 @@ Python demo of TERCOM terrain contour matching: simulate a radar-altimeter profi
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

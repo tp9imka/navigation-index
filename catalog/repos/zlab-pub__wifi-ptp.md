@@ -24,4 +24,4 @@ PTP over Wi-Fi: a patched ath9k driver (Linux 4.19) that timestamps in the Wi-Fi
 
 _Indexed by lane(s): timing-network_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

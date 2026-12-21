@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 974 | C++ | BSD-3-Clause | 2026-12-14 | False | production | high |
+| 980 | C++ | BSD-3-Clause | 2026-12-18 | False | production | high |
 
 C++ SDK exposing high-level MAVLink plugins (action, mission, offboard, telemetry, camera) with a gRPC server for other languages.
 
@@ -43,4 +43,4 @@ C++ SDK exposing high-level MAVLink plugins (action, mission, offboard, telemetr
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4,388 | Python | GPL-3.0 | 2026-12-11 | False | production | high |
+| 4,388 | Python | GPL-3.0 | 2026-12-17 | False | production | high |
 
 Python package and CLI for evaluating odometry and SLAM trajectories (ATE/RPE, alignment, plotting) in TUM, KITTI, EuRoC and ROS bag formats.
 
@@ -52,4 +52,4 @@ Python package and CLI for evaluating odometry and SLAM trajectories (ATE/RPE, a
 
 _Indexed by lane(s): sim-data, slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -28,4 +28,4 @@ Tightly coupled LiDAR-inertial-visual estimation and RGB-colored mapping package
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

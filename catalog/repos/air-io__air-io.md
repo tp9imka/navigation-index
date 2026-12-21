@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 300 | Python | BSD-3-Clause | 2026-09-16 | False | active-research | medium |
+| 301 | Python | BSD-3-Clause | 2026-09-16 | False | active-research | medium |
 
 Learning-based inertial odometry for UAVs that improves feature observability by changing the IMU data representation (IEEE RA-L 2025).
 
@@ -40,4 +40,4 @@ Learning-based inertial odometry for UAVs that improves feature observability by
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

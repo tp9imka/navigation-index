@@ -43,4 +43,4 @@ ROS and Python scripts that convert external localisation (fiducials, T265 VIO, 
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

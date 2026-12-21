@@ -32,4 +32,4 @@ Platform for outdoor aerial vision-language navigation: multi-engine simulators 
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

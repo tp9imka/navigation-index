@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 350 | C++ | GPL-3.0 | 2026-11-26 | False | production | high |
+| 353 | C++ | GPL-3.0 | 2026-11-26 | False | production | high |
 
 C++ simulation library for marine robotics with hydrodynamics, underwater rendering and sensors including DVL, USBL, multibeam and forward-looking sonar; has a ROS wrapper.
 
@@ -46,4 +46,4 @@ C++ simulation library for marine robotics with hydrodynamics, underwater render
 
 _Indexed by lane(s): domains-swarm, sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -30,4 +30,4 @@ Julia blade element momentum (BEM) solver for propellers and turbines, returning
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

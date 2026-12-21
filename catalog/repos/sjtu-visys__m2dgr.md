@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,230 | None | MIT | 2026-11-02 | False | active-research | medium |
+| 1,234 | None | MIT | 2026-11-02 | False | active-research | medium |
 
 Multi-modal, multi-scenario ground robot dataset from SJTU with cameras, lidar, IMU, GNSS and more, indoor and outdoor.
 
@@ -28,4 +28,4 @@ Multi-modal, multi-scenario ground robot dataset from SJTU with cameras, lidar, 
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

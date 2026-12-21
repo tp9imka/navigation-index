@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 445 | C++ | NOASSERTION | 2024-04-01 | False | research-prototype | low |
+| 446 | C++ | NOASSERTION | 2024-04-01 | False | research-prototype | low |
 
 Unity3D and ROS framework from MIT for photorealistic camera rendering with real or simulated vehicle dynamics in the loop.
 
@@ -30,4 +30,4 @@ Unity3D and ROS framework from MIT for photorealistic camera rendering with real
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

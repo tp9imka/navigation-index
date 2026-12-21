@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 353 | Python | NOASSERTION | 2026-12-14 | False | production | high |
+| 353 | Python | NOASSERTION | 2026-12-21 | False | production | high |
 
 Python API to connect, log, set parameters and send setpoints/high-level commands to Crazyflies over Crazyradio or USB.
 
@@ -32,4 +32,4 @@ Python API to connect, log, set parameters and send setpoints/high-level command
 
 _Indexed by lane(s): autopilots, domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

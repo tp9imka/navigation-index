@@ -30,4 +30,4 @@ Community fork of AirSim that moved it to newer Unreal Engine 5 releases. The Gi
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

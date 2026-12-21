@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1,488 | Python | LGPL-3.0 | 2026-09-22 | False | active-research | high |
+| 1,490 | Python | LGPL-3.0 | 2026-09-22 | False | active-research | high |
 
 Python toolbox for model predictive control and moving horizon estimation on top of CasADi, with templates for model, controller, estimator and simulator.
 
@@ -31,4 +31,4 @@ Python toolbox for model predictive control and moving horizon estimation on top
 
 _Indexed by lane(s): guidance-planning_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 46,070 | JavaScript | BSD-2-Clause | 2026-12-13 | False | production | high |
+| 46,102 | JavaScript | BSD-2-Clause | 2026-12-21 | False | production | high |
 
 Small, simple JavaScript library for interactive raster/vector maps with a huge plugin ecosystem.
 
@@ -38,4 +38,4 @@ Small, simple JavaScript library for interactive raster/vector maps with a huge 
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

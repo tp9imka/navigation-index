@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 1 | C | MIT | 2025-04-16 | False | research-prototype | medium |
+| 2 | C | MIT | 2025-04-16 | False | research-prototype | medium |
 
 Research implementation, based on linuxptp 3.1.1, that detects and mitigates PTP time-delay attacks by checking path asymmetry around cyclic redundant paths; includes a DPDK man-in-the-middle delay attacker for testing.
 
@@ -33,4 +33,4 @@ Research implementation, based on linuxptp 3.1.1, that detects and mitigates PTP
 
 _Indexed by lane(s): timing_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

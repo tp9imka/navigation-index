@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 3,695 |  | ? | 2026-12-12 | False | educational | medium |
+| 3,697 |  | ? | 2026-12-16 | False | educational | medium |
 
 Community-curated list of event-camera papers, datasets, drivers, simulators and code.
 
@@ -30,4 +30,4 @@ Community-curated list of event-camera papers, datasets, drivers, simulators and
 
 _Indexed by lane(s): slam_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -30,4 +30,4 @@ Visual geo-localization dataset and code designed for aerial vehicles.
 
 _Indexed by lane(s): sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

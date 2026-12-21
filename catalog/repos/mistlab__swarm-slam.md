@@ -34,4 +34,4 @@ Sparse, decentralized collaborative SLAM for multi-robot systems on ROS 2, suppo
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

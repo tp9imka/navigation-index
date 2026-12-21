@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 522 | C++ | NOASSERTION | 2024-06-09 | False | archived | low |
+| 524 | C++ | NOASSERTION | 2024-06-09 | False | archived | low |
 
 ETH package that computes traversability from elevation maps using slope, roughness and step-height filters.
 
@@ -24,4 +24,4 @@ ETH package that computes traversability from elevation maps using slope, roughn
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

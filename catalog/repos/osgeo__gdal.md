@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 6,207 | C++ | NOASSERTION | 2026-12-14 | False | production | high |
+| 6,220 | C++ | NOASSERTION | 2026-12-21 | False | production | high |
 
 Translator library and CLI tools for raster and vector geospatial formats (GeoTIFF, COG, GeoPackage, Shapefile, KML and hundreds more) with reprojection, warping and DEM utilities.
 
@@ -45,4 +45,4 @@ Translator library and CLI tools for raster and vector geospatial formats (GeoTI
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

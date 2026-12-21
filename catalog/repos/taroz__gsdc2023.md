@@ -44,4 +44,4 @@ Code reproducing Taro Suzuki's Google Smartphone Decimeter Challenge 2023 entry 
 
 _Indexed by lane(s): gnss, sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

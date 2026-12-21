@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 259 | Go | MIT | 2026-12-10 | False | production | high |
+| 260 | Go | MIT | 2026-12-21 | False | production | high |
 
 Single-binary Go MAVLink router/proxy supporting serial, UDP and TCP with deduplication.
 
@@ -37,4 +37,4 @@ Single-binary Go MAVLink router/proxy supporting serial, UDP and TCP with dedupl
 
 _Indexed by lane(s): autopilots_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

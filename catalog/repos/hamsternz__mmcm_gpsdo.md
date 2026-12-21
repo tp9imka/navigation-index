@@ -24,4 +24,4 @@ All-digital GPSDO in VHDL for a Basys3 FPGA board: steers the clock with MMCM ph
 
 _Indexed by lane(s): timing-network_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

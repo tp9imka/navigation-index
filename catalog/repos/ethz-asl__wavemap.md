@@ -30,4 +30,4 @@ Multi-resolution occupancy mapping that stores the map as wavelet-compressed oct
 
 _Indexed by lane(s): close-area-planning_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -65,8 +65,8 @@ VO/VIO from monocular, stereo, event cameras with IMU.
 - [IC-GVINS](../../catalog/repos/i2nav-whu__ic-gvins.md) - fit: medium - INS-centric GNSS-visual-inertial navigation system from i2Nav, where the precise INS drives the visual front end and GNSS is fused in a factor graph.
 - [GICI-LIB](../../catalog/repos/chichengcn__gici-open.md) - fit: medium - GNSS/INS/Camera integrated navigation library supporting a range of GNSS modes (SPP, RTK, PPP and variants) tightly fused with inertial and visual data via factor graph optimization.
 - [rpg_mpc (PAMPC)](../../catalog/repos/uzh-rpg__rpg_mpc.md) - fit: medium - Quadrotor MPC built on ACADO code generation, including the Perception-Aware MPC (PAMPC) variant that adds a cost to keep a point of interest visible in the camera while tracking a trajectory.
-- [COVINS / COVINS-G](../../catalog/repos/v4rl-ucy__covins.md) - fit: medium - Centralized collaborative visual-inertial SLAM where agents run VIO and a server merges maps; COVINS-G is VIO-front-end agnostic.
 - [OKVIS2-X](../../catalog/repos/ethz-mrl__okvis2-x.md) - fit: medium - Extension of OKVIS2 that can additionally use dense depth or LiDAR and fuse GNSS.
+- [COVINS / COVINS-G](../../catalog/repos/v4rl-ucy__covins.md) - fit: medium - Centralized collaborative visual-inertial SLAM where agents run VIO and a server merges maps; COVINS-G is VIO-front-end agnostic.
 - [DepthAI Core](../../catalog/repos/luxonis__depthai-core.md) - fit: medium - C++ core library and Python bindings for Luxonis OAK cameras: on-device stereo depth, neural inference and feature tracking pipelines.
 - [GVINS dataset](../../catalog/repos/hkust-aerial-robotics__gvins-dataset.md) - fit: medium - Dataset with synchronized visual, inertial and raw GNSS measurements released with GVINS.
 - [OKVIS2](../../catalog/repos/ethz-mrl__okvis2.md) - fit: medium - Keyframe-based visual-inertial SLAM with loop closure and a realtime scalable factor-graph design; second generation of OKVIS.

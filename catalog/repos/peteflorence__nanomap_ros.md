@@ -24,4 +24,4 @@ C++/ROS library that answers obstacle proximity queries from a history of depth 
 
 _Indexed by lane(s): close-area-innovation_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

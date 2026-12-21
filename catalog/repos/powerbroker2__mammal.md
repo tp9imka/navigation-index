@@ -29,4 +29,4 @@ Python package (Magnetic Anomaly Map Matching Airborne and Land) for simulating 
 
 _Indexed by lane(s): alt-nav_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

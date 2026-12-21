@@ -37,4 +37,4 @@ C++ monocular VIO: ORB features tracked with Lucas-Kanade flow, parallax-based k
 
 _Indexed by lane(s): ua-ru-round2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

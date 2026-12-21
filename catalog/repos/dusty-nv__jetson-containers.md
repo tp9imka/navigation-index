@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 4,912 | Jupyter Notebook | NOASSERTION | 2026-12-14 | False | production | high |
+| 4,913 | Jupyter Notebook | NOASSERTION | 2026-12-21 | False | production | high |
 
 Build system and prebuilt containers for ML on Jetson (PyTorch, ROS, LLMs, VLMs) matched to JetPack versions.
 
@@ -36,4 +36,4 @@ Build system and prebuilt containers for ML on Jetson (PyTorch, ROS, LLMs, VLMs)
 
 _Indexed by lane(s): gap-fill_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 200 | C++ | ? | 2026-01-07 | False | research-prototype | low |
+| 201 | C++ | ? | 2026-01-07 | False | research-prototype | low |
 
 Invariant filter fusing monocular or stereo visual-inertial data with raw GNSS.
 
@@ -24,4 +24,4 @@ Invariant filter fusing monocular or stereo visual-inertial data with raw GNSS.
 
 _Indexed by lane(s): innovation-pa-wider_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

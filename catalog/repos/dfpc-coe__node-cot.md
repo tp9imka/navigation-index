@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 44 | TypeScript | MIT | 2026-12-10 | False | production | high |
+| 44 | TypeScript | MIT | 2026-12-16 | False | production | high |
 
 JavaScript/TypeScript library for parsing, building and converting Cursor-on-Target messages, including GeoJSON conversion and TAK protobuf.
 
@@ -38,4 +38,4 @@ JavaScript/TypeScript library for parsing, building and converting Cursor-on-Tar
 
 _Indexed by lane(s): planning-gis-c2_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

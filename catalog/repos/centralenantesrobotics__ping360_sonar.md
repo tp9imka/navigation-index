@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 50 | C++ | MIT | 2026-07-02 | False | production | medium |
+| 50 | C++ | MIT | 2026-12-18 | False | production | medium |
 
 ROS package that drives the Ping360 scanning sonar and publishes scans as images and laser-scan style messages.
 
@@ -28,4 +28,4 @@ ROS package that drives the Ping360 scanning sonar and publishes scans as images
 
 _Indexed by lane(s): domains-swarm_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

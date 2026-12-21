@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 64,395 | Python | MIT | 2026-12-14 | False | production | low |
+| 66,435 | Python | MIT | 2026-12-21 | False | production | low |
 
 Open driver-assistance robotics stack. Its current locationd fuses IMU and camera odometry in a pose Kalman filter; GNSS is still read and logged (ubloxd, qcomgpsd) but the laika-based GNSS fusion has been removed.
 
@@ -28,4 +28,4 @@ Open driver-assistance robotics stack. Its current locationd fuses IMU and camer
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

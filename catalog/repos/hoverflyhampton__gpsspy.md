@@ -30,4 +30,4 @@ Python implementation of GPS jamming detection from receiver signal-to-noise rat
 
 _Indexed by lane(s): gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 11 | Python | ? | 2026-03-11 | False | research-prototype | high |
+| 12 | Python | ? | 2026-03-11 | False | research-prototype | high |
 
 Passive positioning using Starlink downlink signals as signals of opportunity: SDR capture, blind OFDM analysis, Doppler extraction, TDOA/FDOA solver and EKF with TLE-based orbits.
 
@@ -41,4 +41,4 @@ Passive positioning using Starlink downlink signals as signals of opportunity: S
 
 _Indexed by lane(s): alt-nav, gnss_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

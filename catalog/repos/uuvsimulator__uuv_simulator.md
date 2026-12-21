@@ -4,7 +4,7 @@
 
 | stars | language | license | last push | archived | maturity | quick-build fit |
 |---|---|---|---|---|---|---|
-| 890 | Python | NOASSERTION | 2023-08-08 | True | archived | low |
+| 891 | Python | NOASSERTION | 2023-08-08 | True | archived | low |
 
 Gazebo/ROS packages for underwater vehicle simulation with hydrodynamics, thrusters and sensors; archived.
 
@@ -29,4 +29,4 @@ Gazebo/ROS packages for underwater vehicle simulation with hydrodynamics, thrust
 
 _Indexed by lane(s): domains-swarm, sim-data_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._

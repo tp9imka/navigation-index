@@ -31,4 +31,4 @@ UZH RPG code fusing a learned inertial displacement model with an EKF for drone 
 
 _Indexed by lane(s): ins-fusion_
 
-_GitHub metadata fetched 2026-12-14._
+_GitHub metadata fetched 2026-12-21._
