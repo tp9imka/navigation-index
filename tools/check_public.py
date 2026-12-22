@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail on employer, event, tooling and machine-path wording in tracked, non-generated files.
+"""Fail on private-name, event, tooling and machine-path wording in tracked, non-generated files.
 
 Rules: the public-release spec, hygiene section. Output one `path:line:term` per hit (line 0 = the
 file path itself matches), exit 1 on any hit that the allow-list does not cover.
@@ -12,12 +12,17 @@ file path itself matches), exit 1 on any hit that the allow-list does not cover.
 Allow-list: tools/public_allowlist.json, a list of entries
   {"path": "...", "term": "<term name or *>", "line": <int, optional>, "text": "<substring, optional>",
    "reason": "<why this is a third-party fact or a placeholder>"}
+Private names are not listed here, because this file is public. Put them one per line, spelled the way
+they must not appear, in tools/private_terms.txt (git-ignored) or in $PRIVATE_TERMS. A hit prints as
+"private term 1", never as the name.
+
 An entry covers a hit when path and term match and, if given, the line number matches and the line
 contains `text`. Entries without a reason are an error. Entries that cover nothing are reported.
 Stdlib only.
 """
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -26,13 +31,21 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ALLOWLIST = ROOT / "tools" / "public_allowlist.json"
+PRIVATE = ROOT / "tools" / "private_terms.txt"
+
+
+def private_terms(text):
+    """One case-sensitive whole-word term per non-empty line."""
+    names = [s.strip() for s in text.splitlines() if s.strip()]
+    return [(f"private term {i}", re.compile(rf"(?<!\w){re.escape(s)}(?!\w)")) for i, s in enumerate(names, 1)]
+
+
+def load_private():
+    return private_terms(os.environ.get("PRIVATE_TERMS") or (PRIVATE.read_text() if PRIVATE.exists() else ""))
+
 
 # (term name, regex). The name is what an allow-list entry and the output refer to.
 TERMS = [
-    ("EDGE", re.compile(r"\bEDGE\b")),
-    ("EDGE Group", re.compile(r"\bEDGE Group\b", re.I)),
-    ("Autonomous Frontiers", re.compile(r"Autonomous Frontiers", re.I)),
-    ("Challenge 2", re.compile(r"\bchallenge[ _-]2\b", re.I)),
     ("/Users/", re.compile(r"/Users/")),
     ("/home/<name>/", re.compile(r"/home/[A-Za-z_][A-Za-z0-9._-]*/")),
     ("loop-NN", re.compile(r"\bloop-[0-9]+[a-z]?\b")),
@@ -45,7 +58,7 @@ TERMS = [
     ("Day 1", re.compile(r"\bday[ _-]?1\b", re.I)),
     ("organiser", re.compile(r"\borgani[sz]ers?\b", re.I)),
     ("judges", re.compile(r"\bjudges\b", re.I)),
-]
+] + load_private()
 TERM_NAMES = [n for n, _ in TERMS]
 
 # Generated files are checked after a rebuild (--include-generated), not allow-listed.

@@ -13,14 +13,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_public as cp  # noqa: E402
 
 FIXTURES = {
-    "docs/clean.md": "Resilient PNT for small drones. Edge cases and an edge detector are fine.\n",
-    "docs/employer.md": "Built for the EDGE Group event.\nChallenge 2 brief.\nAutonomous Frontiers track.\n",
+    "docs/clean.md": "Resilient PNT for small drones. Acme cases and an acme detector are fine.\n",
+    "docs/private.md": "Built for the ACME event.\nBig Track brief.\nACMES is another word.\n",
     "docs/paths.md": "see /Users/someone/x and /home/alice/y\n",
     "docs/tags.md": "added in loop-13b, loop80 is a file suffix\n",
     "docs/tools.md": "made with farmout and Kiro, the Codex lane, thanks Ivan\n",
     "docs/event.md": "On the day, Day-1 and day1 and Day 1; organisers and organizers; the judges\nhackathon day\n",
     "docs/ok-words.md": "day 10 and day12 and kirov and Ivanov and judged\n",
-    "catalog/generated.md": "EDGE in a generated file\n",
+    "catalog/generated.md": "ACME in a generated file\n",
     "loop/notes.md": "loop-13 inside loop/ is allowed\n",
     "data/loop-05.json": "{}\n",
 }
@@ -33,24 +33,26 @@ def terms_of(hits, path):
 class TestScan(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        cls.terms, cp.TERMS = cp.TERMS, cp.TERMS + cp.private_terms("ACME\n\nBig Track\n")
         cls.tmp = Path(tempfile.mkdtemp())
         for p, text in FIXTURES.items():
             (cls.tmp / p).parent.mkdir(parents=True, exist_ok=True)
             (cls.tmp / p).write_text(text)
-        (cls.tmp / "docs" / "blob.bin").write_bytes(b"\0EDGE\0")
+        (cls.tmp / "docs" / "blob.bin").write_bytes(b"\0ACME\0")
         cls.hits = cp.scan(cls.tmp, list(FIXTURES) + ["docs/blob.bin"])
 
     @classmethod
     def tearDownClass(cls):
+        cp.TERMS = cls.terms
         shutil.rmtree(cls.tmp)
 
     def test_clean_file_has_no_hits(self):
         self.assertEqual(terms_of(self.hits, "docs/clean.md"), [])
         self.assertEqual(terms_of(self.hits, "docs/ok-words.md"), [])
 
-    def test_employer_terms(self):
-        self.assertEqual(terms_of(self.hits, "docs/employer.md"),
-                         ["Autonomous Frontiers", "Challenge 2", "EDGE", "EDGE Group"])
+    def test_private_terms_hide_the_name(self):
+        h = [x for x in self.hits if x["path"] == "docs/private.md"]
+        self.assertEqual([(x["line"], x["term"]) for x in h], [(1, "private term 1"), (2, "private term 2")])
 
     def test_machine_paths(self):
         self.assertEqual(terms_of(self.hits, "docs/paths.md"), ["/Users/", "/home/<name>/"])
@@ -70,7 +72,7 @@ class TestScan(unittest.TestCase):
     def test_generated_and_loop_skipped(self):
         self.assertEqual(terms_of(self.hits, "catalog/generated.md"), [])
         self.assertEqual(terms_of(self.hits, "loop/notes.md"), [])
-        self.assertIn("EDGE", terms_of(cp.scan(self.tmp, ["catalog/generated.md"], include_generated=True),
+        self.assertIn("private term 1", terms_of(cp.scan(self.tmp, ["catalog/generated.md"], include_generated=True),
                                        "catalog/generated.md"))
 
     def test_path_name_is_checked(self):

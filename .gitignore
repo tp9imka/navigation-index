@@ -15,3 +15,6 @@ navkit-cache/
 
 # Driver state lives outside the public tree (private vault).
 loop/
+
+# private names for tools/check_public.py, one per line
+tools/private_terms.txt
